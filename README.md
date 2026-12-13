@@ -5,7 +5,9 @@ Meine Rezeptsammlung als Webseite: https://morfeo835.github.io/rezepte/
 - Mengen auf andere Portionszahlen umrechnen (+ / −)
 - Zutaten antippen = schon vorhanden (durchgestrichen)
 - „Zutaten in Bring“ übergibt das Rezept an die Bring-App
-- Läuft auch auf alten Geräten (iPad 2, Safari 9): nur ES5-JavaScript, kein Framework
+- Kochmodus: ein Schritt pro Bildschirm, Bildschirm bleibt an, Timer aus den Zeitangaben im Text
+- Rezepte stehen in ihrer Originalsprache (Deutsch, Englisch, Spanisch, Schwedisch)
+- Kein Framework, kein Build-Schritt: Jekyll auf GitHub Pages, schlichtes CSS und JavaScript
 
 ## Ein Rezept anlegen
 
