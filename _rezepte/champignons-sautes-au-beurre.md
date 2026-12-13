@@ -7,7 +7,7 @@ zeit: 10
 quelle: "Julia Child: Mastering the Art of French Cooking"
 zutaten:
   - {menge: 225, einheit: "g", name: "frische Champignons", hinweis: "gewaschen, gut getrocknet"}
-  - {menge: 1, einheit: "EL", name: "Butter"}
+  - {menge: 2, einheit: "EL", name: "Butter"}
   - {menge: 1, einheit: "EL", name: "Öl"}
   - {menge: 1.5, einheit: "EL", name: "Schalotten oder Frühlingszwiebeln", hinweis: "1–2 EL, fein gehackt, optional"}
   - {name: "Salz und Pfeffer"}
