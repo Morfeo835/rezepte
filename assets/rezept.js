@@ -35,9 +35,14 @@
     return (ganz > 0 ? ganz : '') + BRUCH[rest];
   }
 
+  var textEl = document.getElementById('portion-text');
+  var mehrzahl = textEl.textContent;
+  var EINZAHL = { 'Personen': 'Person', 'Portionen': 'Portion', 'Gläser': 'Glas', 'Stück': 'Stück' };
+
   function aktualisiere() {
     var faktor = aktuell / basis;
     anzahlEl.textContent = formatiere(aktuell, '');
+    textEl.textContent = (aktuell === 1 && EINZAHL[mehrzahl]) ? EINZAHL[mehrzahl] : mehrzahl;
     for (var i = 0; i < zutaten.length; i++) {
       var li = zutaten[i];
       var menge = parseFloat(li.getAttribute('data-menge'));

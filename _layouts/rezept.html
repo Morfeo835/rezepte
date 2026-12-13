@@ -9,7 +9,7 @@ layout: default
 
   <div class="portionen">
     <button type="button" class="knopf rund" id="weniger" aria-label="Weniger">−</button>
-    <span class="portionen-wert"><span id="anzahl">{{ page.portionen }}</span> {{ page.portionen_text | default: "Portionen" }}</span>
+    <span class="portionen-wert"><span id="anzahl">{{ page.portionen }}</span> <span id="portion-text">{{ page.portionen_text | default: "Portionen" }}</span></span>
     <button type="button" class="knopf rund" id="mehr" aria-label="Mehr">+</button>
   </div>
 
