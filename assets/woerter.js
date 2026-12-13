@@ -62,6 +62,7 @@ export const WORTGRUPPEN = [
   ['salz', 'salt', 'sal'],
   ['pfeffer', 'pimienta'],
   ['zucker', 'sugar', 'azúcar', 'socker'],
+  ['grümmel', 'kandis', 'rock sugar'],
   ['honig', 'honey', 'miel'],
   ['essig', 'vinegar', 'vinagre'],
   ['sojasauce', 'soy sauce', 'tamari', 'soja'],
