@@ -241,10 +241,11 @@ button, input { font-family: inherit; }
 }
 .zutat .menge {
   -webkit-box-flex: 0; -webkit-flex: 0 0 120px; flex: 0 0 120px;
-  padding: 11px 12px 10px 20px;
+  padding: 11px 12px 10px 10px;
   text-align: right;
   font-weight: 600;
-  white-space: nowrap;
+  line-height: 1.3;
+  -webkit-hyphens: auto; hyphens: auto;
 }
 .zutat .name {
   -webkit-box-flex: 1; -webkit-flex: 1 1 auto; flex: 1 1 auto;
@@ -317,7 +318,7 @@ button, input { font-family: inherit; }
     background-image: -webkit-linear-gradient(left, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
     background-image: linear-gradient(to right, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
   }
-  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 10px; }
+  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 6px; font-size: 17px; }
   .zutat .name { padding-right: 18px; }
   .gruppe { padding-left: 114px; padding-right: 18px; }
   .tipp, .bring { margin-left: 18px; margin-right: 18px; }
