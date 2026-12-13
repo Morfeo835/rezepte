@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<article class="rezept" id="rezept" data-portionen="{{ page.portionen }}">
+  <h1>{{ page.title }}</h1>
+  <p class="meta">
+    {{ page.kategorie }}{% if page.zeit %} · {{ page.zeit }} Min.{% endif %}
+  </p>
+
+  <div class="portionen">
+    <button type="button" class="knopf rund" id="weniger" aria-label="Weniger">−</button>
+    <span class="portionen-wert"><span id="anzahl">{{ page.portionen }}</span> {{ page.portionen_text | default: "Portionen" }}</span>
+    <button type="button" class="knopf rund" id="mehr" aria-label="Mehr">+</button>
+  </div>
+
+  <div class="spalten">
+    <section class="zutaten">
+      <h2>Zutaten</h2>
+      <ul id="zutatenliste">
+      {% for z in page.zutaten %}{% if z.gruppe %}
+        <li class="gruppe">{{ z.gruppe }}</li>{% else %}
+        <li class="zutat" data-menge="{{ z.menge }}" data-einheit="{{ z.einheit }}">
+          <span class="menge">{{ z.menge }} {{ z.einheit }}</span>
+          <span class="name">{{ z.name }}{% if z.hinweis %} <small>{{ z.hinweis }}</small>{% endif %}</span>
+        </li>{% endif %}{% endfor %}
+      </ul>
+      <p class="tipp">Antippen = schon da (wird durchgestrichen).</p>
+      <a class="knopf bring" id="bring" href="#">Zutaten in Bring</a>
+      <p class="tipp" id="bring-hinweis"></p>
+    </section>
+
+    <section class="zubereitung">
+      <h2>Zubereitung</h2>
+      {{ content }}
+      {% if page.quelle %}<p class="quelle">Quelle: {{ page.quelle }}</p>{% endif %}
+    </section>
+  </div>
+</article>
+<script src="{{ '/assets/rezept.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

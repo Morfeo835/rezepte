@@ -1,0 +1,6 @@
+---
+layout: null
+---
+[{% for r in site.rezepte %}
+  {"titel": {{ r.title | jsonify }}, "kategorie": {{ r.kategorie | jsonify }}, "url": {{ r.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]

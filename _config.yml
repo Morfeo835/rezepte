@@ -1,0 +1,20 @@
+title: Rezepte
+description: Meine Rezeptsammlung
+baseurl: /rezepte
+url: https://morfeo835.github.io
+lang: de
+
+collections:
+  rezepte:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      type: rezepte
+    values:
+      layout: rezept
+
+exclude:
+  - README.md
+  - werkzeuge

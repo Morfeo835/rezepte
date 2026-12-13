@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Rezepte">
+<meta name="robots" content="noindex">
+<title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% if page.layout == 'rezept' %}{% include jsonld.html %}{% endif %}
+</head>
+<body>
+<header class="kopf">
+  <a class="kopf-titel" href="{{ '/' | relative_url }}">Rezepte</a>
+</header>
+<main class="inhalt">
+{{ content }}
+</main>
+</body>
+</html>

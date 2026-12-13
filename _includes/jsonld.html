@@ -1,0 +1,13 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": {{ page.title | jsonify }},
+  "recipeYield": {{ page.portionen | append: " " | append: page.portionen_text | strip | jsonify }},
+  "recipeCategory": {{ page.kategorie | jsonify }},
+  "recipeIngredient": [{% assign erste = true %}{% for z in page.zutaten %}{% if z.name %}{% unless erste %},{% endunless %}{% assign erste = false %}
+    {% capture s %}{{ z.menge }} {{ z.einheit }} {{ z.name }}{% endcapture %}{{ s | normalize_whitespace | strip | jsonify }}{% endif %}{% endfor %}
+  ],
+  "recipeInstructions": {{ content | strip_html | normalize_whitespace | strip | jsonify }}
+}
+</script>
