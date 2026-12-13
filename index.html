@@ -7,8 +7,8 @@ layout: default
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen" autocomplete="off">
 </label>
 <nav class="reiterleiste" id="kategorien" aria-label="Kategorien">
-  <button type="button" class="knopf aktiv" data-kat="">Alle</button>{% for g in gruppen %}
-  <button type="button" class="knopf" data-kat="{{ g.name }}">{{ g.name }}</button>{% endfor %}
+  <button type="button" class="knopf" data-kat="" aria-pressed="true">Alle</button>{% for g in gruppen %}
+  <button type="button" class="knopf" data-kat="{{ g.name }}" aria-pressed="false">{{ g.name }}</button>{% endfor %}
 </nav>
 <div class="stapel">
 {% for g in gruppen %}
@@ -21,5 +21,5 @@ layout: default
 </section>
 {% endfor %}
 </div>
-<p class="leer versteckt" id="leer">Keine Karte passt. Versuch eine andere Zutat oder tippe auf „Alle“.</p>
-<script src="{{ '/assets/liste.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<p class="leer" id="leer" hidden>Keine Karte passt. Versuch eine andere Zutat oder tippe auf „Alle“.</p>
+<script type="module" src="{{ '/assets/liste.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

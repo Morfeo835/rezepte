@@ -26,13 +26,37 @@ layout: default
       </ul>
       <p class="tipp">Tippe auf eine Zutat, die schon da ist, um sie abzuhaken.</p>
       <a class="bring" id="bring" href="#">Zutaten in Bring</a>
-      <p class="tipp" id="bring-hinweis"></p>
     </section>
 
     <section class="zubereitung">
+      <button type="button" class="kochmodus-start" id="km-start" hidden>Kochmodus starten</button>
       {{ content }}
       {% if page.quelle %}<p class="quelle">Quelle: {{ page.quelle }}</p>{% endif %}
     </section>
   </div>
 </article>
-<script src="{{ '/assets/rezept.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<dialog class="kochmodus" id="kochmodus" aria-labelledby="km-titel">
+  <header class="km-kopf">
+    <div>
+      <p class="km-titel" id="km-titel">{{ page.title }}</p>
+      <p class="km-fortschritt" id="km-fortschritt"></p>
+    </div>
+    <button type="button" class="km-beenden" id="km-beenden">Beenden</button>
+  </header>
+  <div class="km-timerleiste" id="km-timerleiste" aria-live="polite"></div>
+  <section class="km-schritt" id="km-schritt">
+    <p class="km-nummer" id="km-nummer"></p>
+    <div class="km-text" id="km-text"></div>
+    <div class="km-timerknoepfe" id="km-timerknoepfe"></div>
+  </section>
+  <details class="km-zutaten">
+    <summary id="km-zutaten-titel">Zutaten</summary>
+    <ul class="zeilen" id="km-zutatenliste"></ul>
+  </details>
+  <footer class="km-fuss">
+    <button type="button" class="km-zurueck" id="km-zurueck">Zurück</button>
+    <button type="button" class="km-weiter" id="km-weiter">Weiter</button>
+  </footer>
+</dialog>
+<div class="timerleiste-seite" id="timerleiste-seite" aria-live="polite"></div>
+<script type="module" src="{{ '/assets/rezept.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

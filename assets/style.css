@@ -1,39 +1,44 @@
-/* Rezept-Karteikasten.
-   Muss auch in Safari 9 (iPad 2) laufen: keine CSS-Variablen, kein Grid,
-   Flexbox mit -webkit-Präfix. Schriften sind auf iOS/macOS eingebaut.
+/* Rezept-Karteikasten */
 
-   Farben
-   Kasten      #4F6A5C  graugrünes Blech des Karteikastens
-   Kasten dkl. #3F574B
-   Karte       #FFFEFA
-   Linienblau  #BCD2EA
-   Randrot     #C8323C
-   Tinte       #1E2B45
-   Bleistift   #6B7385  (Nebeninfos)
-*/
+:root {
+  --kasten: #4F6A5C;        /* graugrünes Blech des Karteikastens */
+  --kasten-dunkel: #3F574B;
+  --kasten-hell: #CFDCD3;
+  --karte: #FFFEFA;
+  --linie: #BCD2EA;         /* blaue Karteilinien */
+  --linie-zart: #DDE8F4;
+  --rand: #C8323C;          /* roter Randstrich */
+  --tinte: #1E2B45;
+  --bleistift: #6B7385;
+  --fokus: #F2C94C;
 
-* { -webkit-box-sizing: border-box; box-sizing: border-box; }
+  --schreibmaschine: "American Typewriter", "Courier Prime", "Courier New", serif;
+  --text: "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --rand-x: 28px;           /* Innenabstand der Karte */
+  --mengen-spalte: 120px;   /* bis zum roten Randstrich */
+  --zeile: 32px;            /* Linienabstand in der Zubereitung */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: #4F6A5C;
-  color: #1E2B45;
-  font-family: "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 19px;
-  line-height: 1.5;
+  background: var(--kasten);
+  color: var(--tinte);
+  font: 19px/1.5 var(--text);
 }
 
-a { color: #1E2B45; }
-button, input { font-family: inherit; }
-
-:focus { outline: 3px solid #F2C94C; outline-offset: 2px; }
+a { color: var(--tinte); }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
 
 .unsichtbar {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
-  clip: rect(0 0 0 0); white-space: nowrap;
+  clip-path: inset(50%); white-space: nowrap;
 }
-.versteckt { display: none !important; }
+[hidden] { display: none !important; }
 
 /* ---------- Kopf auf dem Kasten ---------- */
 
@@ -41,32 +46,31 @@ button, input { font-family: inherit; }
   max-width: 1040px;
   margin: 0 auto;
   padding: 22px 24px 6px;
-  color: #FFFEFA;
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  -webkit-box-align: baseline; -webkit-align-items: baseline; align-items: baseline;
-  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  color: var(--karte);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 16px;
 }
 .kasten-titel {
-  margin: 0 16px 0 0;
-  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
-  font-weight: normal;
-  font-size: 40px;
-  line-height: 1.1;
+  margin: 0;
+  font: normal 40px/1.1 var(--schreibmaschine);
   letter-spacing: -0.5px;
 }
-.kasten-zahl { margin: 0; color: #CFDCD3; font-size: 16px; }
+.kasten-zahl { margin: 0; color: var(--kasten-hell); font-size: 16px; }
 
 .zurueck {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   min-height: 48px;
-  padding: 10px 0;
-  color: #FFFEFA;
+  color: var(--karte);
   font-size: 18px;
   font-weight: 600;
   text-decoration: none;
   border-bottom: 2px solid #9DB5A7;
 }
-.zurueck:before { content: "‹"; font-size: 26px; line-height: 0; margin-right: 8px; position: relative; top: 2px; }
+.zurueck::before { content: "‹"; font-size: 26px; line-height: 1; }
 
 .inhalt { max-width: 1040px; margin: 0 auto; padding: 12px 24px 48px; }
 
@@ -74,7 +78,7 @@ button, input { font-family: inherit; }
    Darunter zwei Kanten weiterer Karten: Es ist ein Stapel. */
 
 .karte, .kategorie {
-  background: #FFFEFA;
+  background: var(--karte);
   border-radius: 3px;
   box-shadow: 0 3px 0 -1px #E4E7E0, 0 6px 0 -2px #C9D2CB;
 }
@@ -88,72 +92,56 @@ button, input { font-family: inherit; }
   padding: 12px 18px;
   border: 0;
   border-radius: 3px;
-  background: #FFFEFA;
-  color: #1E2B45;
+  background: var(--karte);
   font-size: 21px;
-  -webkit-appearance: none;
+  appearance: none;
 }
-.suche::-webkit-input-placeholder { color: #8A90A0; }
+.suche::placeholder { color: #8A90A0; }
 
 /* Kategorien als Reiter, wie im Karteikasten */
 .reiterleiste {
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 6px;
   margin: 0 0 22px;
 }
 .reiterleiste .knopf {
   min-height: 48px;
-  margin: 0 6px 8px 0;
   padding: 10px 16px 8px;
   border: 0;
   border-radius: 8px 8px 2px 2px;
-  background: #3F574B;
+  background: var(--kasten-dunkel);
   color: #E4ECE6;
   font-size: 17px;
   cursor: pointer;
-  -webkit-appearance: none;
 }
-.reiterleiste .knopf.aktiv { background: #FFFEFA; color: #1E2B45; font-weight: 600; }
+.reiterleiste .knopf[aria-pressed="true"] { background: var(--karte); color: var(--tinte); font-weight: 600; }
 
-.stapel {
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  -webkit-flex-wrap: wrap; flex-wrap: wrap;
-  -webkit-box-pack: justify; -webkit-justify-content: space-between; justify-content: space-between;
-  -webkit-box-align: start; -webkit-align-items: flex-start; align-items: flex-start;
-}
+/* Karten laufen in Spalten, ohne Lücken unter kurzen Kategorien */
+.stapel { columns: 2 420px; column-gap: 26px; }
 .kategorie {
-  width: 48.8%;
+  break-inside: avoid;
   margin-bottom: 26px;
   padding: 18px 0 10px;
 }
 .kategorie h2 {
   margin: 0;
   padding: 0 22px 8px;
-  border-bottom: 2px solid #C8323C;
-  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
-  font-weight: normal;
-  font-size: 25px;
-  line-height: 1.2;
+  border-bottom: 2px solid var(--rand);
+  font: normal 25px/1.2 var(--schreibmaschine);
 }
 .liste { list-style: none; margin: 0; padding: 0; }
-.liste li { border-bottom: 1px solid #BCD2EA; }
-.liste li:last-child { border-bottom: 0; }
+.liste li + li { border-top: 1px solid var(--linie); }
 .liste a {
   display: block;
   min-height: 48px;
   padding: 11px 22px 10px;
-  font-size: 19px;
   line-height: 1.4;
   text-decoration: none;
 }
 .liste a:active { background: #EEF4FB; }
 
-.leer {
-  margin: 0;
-  padding: 22px;
-  background: #FFFEFA;
-  border-radius: 3px;
-}
+.leer { margin: 0; padding: 22px; background: var(--karte); border-radius: 3px; }
 
 /* ---------- Rezeptkarte ---------- */
 
@@ -162,66 +150,59 @@ button, input { font-family: inherit; }
   margin: 6px 0 0 22px;
   padding: 9px 18px 6px;
   border-radius: 8px 8px 0 0;
-  background: #FFFEFA;
+  background: var(--karte);
   font-size: 16px;
   font-weight: 600;
 }
 
-.rezept { padding: 0 0 28px; }
+.rezept { padding-bottom: 28px; }
 
 .karte-kopf {
-  padding: 20px 28px 12px;
-  border-bottom: 2px solid #C8323C;
+  padding: 20px var(--rand-x) 12px;
+  border-bottom: 2px solid var(--rand);
 }
 .karte-kopf h1 {
   margin: 0;
-  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
-  font-weight: normal;
-  font-size: 36px;
-  line-height: 1.15;
+  font: normal 36px/1.15 var(--schreibmaschine);
   letter-spacing: -0.5px;
+  text-wrap: balance;
 }
-.dauer { margin: 6px 0 0; color: #6B7385; font-size: 17px; }
+.dauer { margin: 6px 0 0; color: var(--bleistift); font-size: 17px; }
 
 .spalten {
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
 }
-.zutaten {
-  -webkit-box-flex: 1; -webkit-flex: 1 1 360px; flex: 1 1 360px;
-  padding: 18px 0 0;
-  border-right: 1px solid #BCD2EA;
-}
-.zubereitung {
-  -webkit-box-flex: 1.4; -webkit-flex: 1.4 1 420px; flex: 1.4 1 420px;
-  padding: 18px 28px 0;
-}
+.zutaten { padding-top: 18px; border-right: 1px solid var(--linie); }
+.zubereitung { padding: 18px var(--rand-x) 0; }
 
 /* Portionen */
 .portionen {
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  -webkit-box-align: center; -webkit-align-items: center; align-items: center;
-  padding: 0 28px 14px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 var(--rand-x) 14px;
 }
 .rund {
+  display: grid;
+  place-items: center;
   width: 52px; height: 52px;
-  border: 2px solid #1E2B45;
-  border-radius: 26px;
-  background: #FFFEFA;
-  color: #1E2B45;
-  font-size: 28px;
-  line-height: 44px;
   padding: 0;
+  border: 2px solid var(--tinte);
+  border-radius: 50%;
+  background: var(--karte);
+  font-size: 28px;
+  line-height: 1;
   cursor: pointer;
-  -webkit-appearance: none;
 }
-.rund:active { background: #1E2B45; color: #FFFEFA; }
+.rund:active { background: var(--tinte); color: var(--karte); }
 .portionen-wert {
-  margin: 0 16px;
+  margin: 0;
   min-width: 140px;
   text-align: center;
   font-size: 21px;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Zutaten auf liniertem Papier: Menge links vom roten Randstrich */
@@ -229,55 +210,50 @@ button, input { font-family: inherit; }
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 1px solid #BCD2EA;
-  background-image: -webkit-linear-gradient(left, transparent 118px, #C8323C 118px, #C8323C 120px, transparent 120px);
-  background-image: linear-gradient(to right, transparent 118px, #C8323C 118px, #C8323C 120px, transparent 120px);
+  border-top: 1px solid var(--linie);
+  background: linear-gradient(to right,
+    transparent calc(var(--mengen-spalte) - 2px),
+    var(--rand) calc(var(--mengen-spalte) - 2px),
+    var(--rand) var(--mengen-spalte),
+    transparent var(--mengen-spalte));
 }
+.zeilen > li { border-bottom: 1px solid var(--linie); }
 .zutat {
-  display: -webkit-box; display: -webkit-flex; display: flex;
+  display: grid;
+  grid-template-columns: var(--mengen-spalte) 1fr;
   min-height: 48px;
-  border-bottom: 1px solid #BCD2EA;
   cursor: pointer;
 }
 .zutat .menge {
-  -webkit-box-flex: 0; -webkit-flex: 0 0 120px; flex: 0 0 120px;
   padding: 11px 12px 10px 10px;
   text-align: right;
   font-weight: 600;
   line-height: 1.3;
-
+  font-variant-numeric: tabular-nums;
 }
-.zutat .name {
-  -webkit-box-flex: 1; -webkit-flex: 1 1 auto; flex: 1 1 auto;
-  padding: 11px 28px 10px 14px;
-}
-.zutat small { color: #6B7385; font-size: 16px; }
-.zutat.erledigt .menge,
-.zutat.erledigt .name {
+.zutat .name { padding: 11px var(--rand-x) 10px 14px; }
+.zutat small { color: var(--bleistift); font-size: 16px; }
+.zutat.erledigt :is(.menge, .name) {
   color: #8A90A0;
-  text-decoration: line-through;
-  -webkit-text-decoration-color: #C8323C;
-  text-decoration-color: #C8323C;
+  text-decoration: line-through var(--rand);
 }
 .gruppe {
-  padding: 16px 28px 6px 134px;
-  border-bottom: 1px solid #BCD2EA;
+  padding: 16px var(--rand-x) 6px calc(var(--mengen-spalte) + 14px);
   font-size: 16px;
   font-weight: 600;
-  color: #C8323C;
+  color: var(--rand);
 }
 
-.tipp { margin: 10px 28px 0; color: #6B7385; font-size: 15px; }
-.tipp:empty { display: none; }
+.tipp { margin: 10px var(--rand-x) 0; color: var(--bleistift); font-size: 15px; }
 
 .bring {
   display: block;
-  margin: 18px 28px 0;
+  margin: 18px var(--rand-x) 0;
   min-height: 56px;
   padding: 15px 20px;
   border-radius: 3px;
-  background: #1E2B45;
-  color: #FFFEFA;
+  background: var(--tinte);
+  color: var(--karte);
   font-size: 19px;
   font-weight: 600;
   text-align: center;
@@ -289,52 +265,211 @@ button, input { font-family: inherit; }
 .zubereitung p { margin: 0 0 16px; color: #4A5468; font-size: 17px; }
 .zubereitung ol {
   margin: 0 0 16px;
-  padding: 0 0 0 30px;
-  line-height: 32px;
-  background-image: -webkit-repeating-linear-gradient(top, transparent 0, transparent 31px, #DDE8F4 31px, #DDE8F4 32px);
-  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, #DDE8F4 31px, #DDE8F4 32px);
+  padding-left: 30px;
+  line-height: var(--zeile);
+  background: repeating-linear-gradient(to bottom,
+    transparent 0 calc(var(--zeile) - 1px),
+    var(--linie-zart) calc(var(--zeile) - 1px) var(--zeile));
 }
-.zubereitung li { margin: 0 0 32px; padding-left: 4px; }
+.zubereitung li { margin-bottom: var(--zeile); padding-left: 4px; }
 .zubereitung li:last-child { margin-bottom: 0; }
-.zubereitung ol li::marker { color: #C8323C; }
+.zubereitung li::marker { color: var(--rand); }
 .zubereitung strong { font-weight: 600; }
 .zubereitung ul { padding-left: 24px; color: #4A5468; font-size: 17px; }
-.quelle { margin-top: 24px !important; color: #6B7385 !important; font-size: 15px !important; }
+.zubereitung .quelle { margin-top: 24px; color: var(--bleistift); font-size: 15px; }
+
+
+/* ---------- Kochmodus ----------
+   Eine Karte füllt den Bildschirm, ein Schritt pro Ansicht. */
+
+.kochmodus-start {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  margin: 0 0 20px;
+  border: 2px solid var(--tinte);
+  border-radius: 3px;
+  background: transparent;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.kochmodus-start:active { background: var(--tinte); color: var(--karte); }
+
+.kochmodus {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--karte);
+  color: var(--tinte);
+}
+.kochmodus[open] { display: flex; flex-direction: column; }
+.kochmodus::backdrop { background: var(--kasten); }
+
+.km-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px var(--rand-x);
+  background: var(--kasten);
+  color: var(--karte);
+}
+.km-titel { margin: 0; font: normal 22px/1.2 var(--schreibmaschine); }
+.km-fortschritt { margin: 2px 0 0; color: var(--kasten-hell); font-size: 16px; }
+.km-beenden {
+  flex: none;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 2px solid var(--kasten-hell);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--karte);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.km-schritt {
+  flex: 1;
+  overflow-y: auto;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 28px var(--rand-x) 20px;
+  touch-action: pan-y;
+}
+.km-nummer {
+  margin: 0 0 8px;
+  color: var(--rand);
+  font: normal 64px/1 var(--schreibmaschine);
+}
+.km-text {
+  --km-zeile: 48px;
+  font-size: clamp(24px, 3.4vw, 32px);
+  line-height: var(--km-zeile);
+  background: repeating-linear-gradient(to bottom,
+    transparent 0 calc(var(--km-zeile) - 1px),
+    var(--linie) calc(var(--km-zeile) - 1px) var(--km-zeile));
+}
+.km-text strong { font-weight: 600; }
+
+.km-timerknoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.km-timerknopf {
+  min-height: 52px;
+  padding: 0 20px;
+  border: 2px solid var(--rand);
+  border-radius: 26px;
+  background: var(--karte);
+  color: var(--rand);
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.km-timerknopf::before { content: "⏱ "; }
+.km-timerknopf:active { background: var(--rand); color: var(--karte); }
+
+.km-zutaten {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  border-top: 2px solid var(--rand);
+}
+.km-zutaten summary {
+  min-height: 52px;
+  padding: 13px var(--rand-x);
+  font-weight: 600;
+  cursor: pointer;
+}
+.km-zutaten[open] .zeilen { max-height: 40vh; overflow-y: auto; }
+
+.km-fuss {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px;
+  padding: 12px var(--rand-x) max(12px, env(safe-area-inset-bottom));
+  background: var(--kasten);
+}
+.km-fuss button {
+  min-height: 64px;
+  border: 0;
+  border-radius: 3px;
+  font-size: 21px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.km-zurueck { background: var(--kasten-dunkel); color: var(--karte); }
+.km-zurueck:disabled { opacity: 0.4; cursor: default; }
+.km-weiter { background: var(--karte); color: var(--tinte); }
+
+/* Laufende Timer: im Kochmodus oben, sonst unten rechts auf der Seite */
+.km-timerleiste:not(:empty) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px var(--rand-x);
+  background: var(--kasten-dunkel);
+}
+.timerleiste-seite {
+  position: fixed;
+  right: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.timer {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--tinte);
+  color: var(--karte);
+  cursor: pointer;
+}
+.timer-zeit { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.timer-label { font-size: 15px; opacity: 0.8; }
+.timer-fertig { background: var(--rand); }
+@media (prefers-reduced-motion: no-preference) {
+  .timer-fertig { animation: blinken 1s steps(2, start) infinite; }
+}
+@keyframes blinken { to { background: var(--tinte); } }
 
 /* ---------- Schmale Bildschirme ---------- */
 
 @media (max-width: 760px) {
+  :root { --rand-x: 18px; --mengen-spalte: 100px; }
   body { font-size: 18px; }
   .kopf { padding: 16px 14px 4px; }
   .inhalt { padding: 10px 10px 36px; }
   .kasten-titel { font-size: 34px; }
-  .kategorie { width: 100%; }
   .reiterleiste {
-    -webkit-flex-wrap: nowrap; flex-wrap: nowrap;
+    flex-wrap: nowrap;
     overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
     margin: 0 -10px 18px;
     padding: 0 10px;
   }
-  .reiterleiste .knopf { -webkit-flex: 0 0 auto; flex: 0 0 auto; margin-bottom: 0; white-space: nowrap; }
-  .karte-kopf { padding: 18px 18px 10px; }
+  .reiterleiste .knopf { flex: none; white-space: nowrap; }
   .karte-kopf h1 { font-size: 29px; }
+  .spalten { grid-template-columns: 1fr; }
   .zutaten { border-right: 0; }
-  .zubereitung { padding: 22px 18px 0; }
-  .portionen { padding: 0 18px 14px; }
-  .zeilen {
-    background-image: -webkit-linear-gradient(left, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
-    background-image: linear-gradient(to right, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
-  }
-  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 6px; font-size: 16px; }
-  .zutat .name { padding-right: 18px; }
-  .gruppe { padding-left: 114px; padding-right: 18px; }
-  .tipp, .bring { margin-left: 18px; margin-right: 18px; }
+  .zubereitung { padding-top: 22px; }
+  .zutat .menge { padding-left: 6px; font-size: 16px; }
   .reiter { margin-left: 12px; }
+  .km-nummer { font-size: 48px; }
+  .km-text { --km-zeile: 40px; font-size: 23px; }
 }
 
 @media print {
-  body { background: #FFFEFA; }
-  .kopf, .reiterleiste, .such-streifen, .bring, .tipp, .portionen button { display: none; }
+  body { background: var(--karte); }
+  .kopf, .reiterleiste, .such-streifen, .bring, .tipp, .portionen button, .kochmodus-start, .timerleiste-seite { display: none; }
   .karte, .kategorie { box-shadow: none; }
 }
