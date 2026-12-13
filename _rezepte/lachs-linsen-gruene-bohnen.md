@@ -1,30 +1,30 @@
 ---
-title: Ofenlachs mit Linsen und grünen Bohnen
+title: Simple roasted salmon with green beans and lentils
 kategorie: Fisch & Meeresfrüchte
 portionen: 2
-portionen_text: Portionen
+portionen_text: servings
 zeit: 70
 zutaten:
-  - {menge: 2, name: "Lachsfilets", hinweis: "ohne Haut, je 115–170 g"}
-  - {menge: 200, einheit: "g", name: "grüne Bohnen"}
-  - {menge: 0.5, name: "Zitrone"}
-  - {menge: 0.5, einheit: "TL", name: "Salz"}
-  - {name: "Pfeffer"}
-  - {gruppe: "Linsen"}
-  - {menge: 75, einheit: "g", name: "Linsen", hinweis: "trocken, gewaschen"}
-  - {menge: 180, einheit: "ml", name: "Wasser"}
-  - {menge: 0.5, name: "Schalotte", hinweis: "fein gehackt"}
-  - {menge: 1, name: "Knoblauchzehe", hinweis: "fein gehackt"}
-  - {menge: 0.5, einheit: "TL", name: "Paprikapulver"}
-  - {menge: 1, einheit: "EL", name: "Tamari", hinweis: "oder Sojasauce"}
-  - {menge: 0.5, einheit: "TL", name: "Apfelessig"}
-  - {menge: 0.5, einheit: "TL", name: "Honig"}
-  - {menge: 1, einheit: "TL", name: "Olivenöl"}
+  - {menge: 2, name: "wild salmon fillets", hinweis: "skin off; 4 oz for women, 6 oz for men"}
+  - {menge: 0.25, einheit: "tsp", name: "kosher salt", hinweis: "divided"}
+  - {menge: 0.5, name: "lemon"}
+  - {name: "freshly ground pepper"}
+  - {menge: 2, einheit: "cups", name: "raw green beans", hinweis: "ends trimmed"}
+  - {menge: 1, einheit: "cup", name: "cooked lentils", hinweis: "see below"}
+  - {gruppe: "Cooked lentils (makes 2 cups)"}
+  - {menge: 1, einheit: "tbsp", name: "olive oil"}
+  - {menge: 1, name: "medium shallot", hinweis: "finely minced"}
+  - {menge: 2, name: "garlic cloves", hinweis: "finely minced"}
+  - {menge: 1, einheit: "tsp", name: "paprika"}
+  - {menge: 1.5, einheit: "cups", name: "water"}
+  - {menge: 0.75, einheit: "cup", name: "dry lentils", hinweis: "rinsed"}
+  - {menge: 2, einheit: "tbsp", name: "tamari", hinweis: "divided"}
+  - {menge: 1, einheit: "tsp", name: "apple cider vinegar"}
+  - {menge: 1, einheit: "tsp", name: "honey"}
 ---
-Originalrezept auf Englisch, hier übersetzt und auf Gramm umgerechnet. Die Linsenmenge ist halbiert, weil das Original doppelt so viel für Reste kocht.
+The lentil recipe makes twice what you need; leftovers keep 5 days in the fridge. The original also keeps half the beans for the next day's lunch.
 
-1. Für die Linsen Öl erhitzen, Schalotte und Knoblauch 1 Minute andünsten. Paprika, Linsen, Wasser und die Hälfte des Tamari dazugeben und aufkochen.
-2. Zugedeckt bei kleiner Hitze 45–55 Minuten köcheln, bis die Linsen weich sind. 10 Minuten ruhen lassen, dann restliches Tamari, Essig und Honig unterrühren.
-3. Ofen auf 230 °C vorheizen. Lachs salzen, pfeffern, aufs Blech legen, mit 3 dünnen Zitronenscheiben belegen und 6–8 Minuten rösten (innen noch glasig; für durchgegart 5 Minuten länger).
-4. Inzwischen etwa 60 ml Wasser mit etwas Salz in einer Pfanne aufkochen, Bohnen darin köcheln, bis das Wasser verdampft ist und sie weich sind. Linsen dazugeben und erwärmen.
-5. Lachs auf Linsen und Bohnen anrichten und mit dem restlichen Zitronensaft beträufeln.
+1. **Lentils:** soften the shallot and garlic in the oil over medium heat for about a minute. Add paprika, lentils, water and 1 tbsp tamari, boil, then cover and simmer on low for 45–55 minutes until tender. Rest 10 minutes covered, then stir in the remaining tamari, vinegar and honey.
+2. Heat the oven to 230°C and line a tray with parchment. Season the salmon, lay three thin lemon slices on top and roast 6–8 minutes until medium-rare (5 minutes more for well done).
+3. Meanwhile boil ¼ cup water with the remaining salt in a skillet, add the beans and simmer until the water is gone and the beans are tender. Add 1 cup lentils and warm through over medium-low heat.
+4. Serve the salmon on the beans and lentils with the rest of the lemon squeezed over.

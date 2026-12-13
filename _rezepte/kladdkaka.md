@@ -1,22 +1,23 @@
 ---
-title: Kladdkaka (schwedischer Schokoladenkuchen)
+title: Kladdkaka
 kategorie: Backen
 portionen: 10
-portionen_text: Stücke
+portionen_text: bitar
 zeit: 45
 zutaten:
-  - {menge: 100, einheit: "g", name: "Butter"}
-  - {menge: 1.5, einheit: "dl", name: "Weizenmehl", hinweis: "ca. 90 g"}
-  - {menge: 4, einheit: "EL", name: "Kakao"}
-  - {menge: 1.5, einheit: "TL", name: "Vanillinzucker"}
-  - {menge: 2, name: "Eier"}
-  - {menge: 3, einheit: "dl", name: "Zucker", hinweis: "ca. 250 g"}
-  - {name: "Puderzucker", hinweis: "zum Bestäuben"}
-  - {name: "geschlagene Sahne", hinweis: "nach Belieben"}
+  - {menge: 100, einheit: "g", name: "smör", hinweis: "Butter"}
+  - {menge: 1.5, einheit: "dl", name: "vetemjöl", hinweis: "Weizenmehl"}
+  - {menge: 4, einheit: "msk", name: "kakao", hinweis: "EL"}
+  - {menge: 1.5, einheit: "tsk", name: "vaniljsocker", hinweis: "TL"}
+  - {menge: 2, name: "ägg"}
+  - {menge: 3, einheit: "dl", name: "socker"}
+  - {name: "florsocker", hinweis: "Puderzucker"}
+  - {name: "vispad grädde", hinweis: "nach Belieben"}
 ---
-Originalrezept auf Schwedisch, hier übersetzt. Ergibt 10 bis 12 Stücke.
+10–12 bitar. Deutsche Hinweise wie in deiner Vorlage.
 
-1. Ofen auf 175 °C vorheizen. Butter in einem Topf schmelzen und vom Herd nehmen.
-2. Alle anderen Zutaten dazugeben und gut verrühren.
-3. In eine gefettete runde Form (am besten mit herausnehmbarem Boden) füllen und 30–35 Minuten backen. Der Kuchen bleibt flach und soll in der Mitte noch klebrig sein.
-4. Auf eine Platte setzen, mit Puderzucker bestäuben und nach Wunsch mit geschlagener Sahne servieren.
+1. Sätt ugnen på 175°. Smält smöret i en kastrull och ta den från värmen.
+2. Rör ner resten av ingredienserna tills allt är väl blandat.
+3. Häll smeten i en smord form, gärna med löstagbar botten (runde Kuchenform).
+4. Grädda 30–35 minuter. Kakan blir låg och ska vara lite kladdig i mitten (in der Mitte noch feucht).
+5. Lägg kakan på ett fat och pudra över florsocker. Servera gärna med vispad grädde.

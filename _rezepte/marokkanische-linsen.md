@@ -1,29 +1,28 @@
 ---
-title: Marokkanische Schmorlinsen
+title: Moroccan Stewed Lentils
 kategorie: Vegan
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 60
 quelle: "The Spruce Eats (Christine Benlafquih)"
 zutaten:
-  - {menge: 400, einheit: "g", name: "braune oder grüne Linsen"}
-  - {menge: 3, name: "große reife Tomaten", hinweis: "2–3, gerieben"}
-  - {menge: 1, name: "mittelgroße Zwiebel", hinweis: "gehackt"}
-  - {menge: 4, name: "Knoblauchzehen", hinweis: "3–5, gehackt"}
-  - {menge: 4, einheit: "EL", name: "Petersilie und/oder Koriander", hinweis: "gehackt"}
-  - {menge: 2.5, einheit: "TL", name: "Kreuzkümmel"}
-  - {menge: 2.5, einheit: "TL", name: "Paprikapulver"}
-  - {menge: 1.5, einheit: "TL", name: "Ingwerpulver"}
-  - {menge: 0.5, einheit: "TL", name: "Pfeffer"}
-  - {menge: 2, einheit: "TL", name: "Salz"}
-  - {menge: 80, einheit: "ml", name: "Olivenöl"}
-  - {menge: 2, einheit: "l", name: "Wasser"}
-  - {name: "Cayennepfeffer", hinweis: "nach Belieben"}
+  - {menge: 2, einheit: "cups", name: "brown or green lentils"}
+  - {menge: 2.5, name: "large ripe tomatoes", hinweis: "2 or 3, grated"}
+  - {menge: 1, name: "medium onion", hinweis: "chopped"}
+  - {menge: 4, name: "cloves of garlic", hinweis: "3 to 5, finely chopped or pressed"}
+  - {menge: 4, einheit: "tbsp", name: "chopped fresh parsley and/or cilantro"}
+  - {menge: 2.5, einheit: "tsp", name: "cumin"}
+  - {menge: 2.5, einheit: "tsp", name: "paprika"}
+  - {menge: 1.5, einheit: "tsp", name: "ginger"}
+  - {menge: 0.5, einheit: "tsp", name: "pepper"}
+  - {name: "cayenne pepper", hinweis: "to taste, optional"}
+  - {menge: 2, einheit: "tsp", name: "salt"}
+  - {menge: 0.33, einheit: "cup", name: "olive oil"}
+  - {menge: 2, einheit: "liters", name: "water"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Reicht für 4 bis 6 Personen.
+Serves 4 to 6. Pick over and rinse the lentils; no soaking needed.
 
-1. Linsen verlesen und waschen (Einweichen ist nicht nötig).
-2. Alle Zutaten mit dem Wasser in einem Schnellkochtopf oder schweren Topf mischen und zum Köcheln bringen.
-3. Im Schnellkochtopf 35–40 Minuten garen, im normalen Topf zugedeckt etwa 1½ Stunden. Bei Bedarf etwas Wasser nachgießen.
-4. Ist noch zu viel Flüssigkeit da, offen einkochen, bis die Sauce sämig ist. Abschmecken.
-5. Mit Fladenbrot zum Aufnehmen servieren. Ein Schuss gutes Olivenöl zum Schluss passt gut.
+1. Combine everything with the water in a pressure cooker or heavy pot and bring to a simmer.
+2. Pressure cooker: cook covered under pressure over medium heat for 35–40 minutes. Pot: cover and simmer about 1½ hours, adding a little water if it gets dry.
+3. If the lentils are still swimming, reduce the sauce until it's ample but not watery. Adjust the seasoning.
+4. Serve with crusty bread to scoop it up. A swirl of good olive oil at the end is nice.

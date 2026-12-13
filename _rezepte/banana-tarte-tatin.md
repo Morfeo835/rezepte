@@ -1,28 +1,28 @@
 ---
-title: Bananen-Tarte-Tatin
+title: Banana tarte tatin
 kategorie: Desserts & Süßes
 portionen: 6
-portionen_text: Personen
+portionen_text: servings
 zeit: 45
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 250, einheit: "g", name: "Blätterteig"}
-  - {menge: 4, name: "große Bananen"}
-  - {menge: 60, einheit: "g", name: "Butter", hinweis: "ungesalzen"}
-  - {menge: 150, einheit: "g", name: "feiner Zucker"}
-  - {menge: 0.25, einheit: "TL", name: "gemahlener Zimt"}
-  - {menge: 1, name: "Bio-Orange"}
-  - {name: "Mehl zum Ausrollen"}
-  - {gruppe: "Nach Belieben"}
-  - {name: "Crème fraîche"}
-  - {name: "Vanilleeis und Kokosraspel"}
+  - {menge: 60, einheit: "g", name: "unsalted butter"}
+  - {menge: 150, einheit: "g", name: "caster sugar"}
+  - {menge: 4, name: "large bananas"}
+  - {menge: 0.25, einheit: "tsp", name: "ground cinnamon"}
+  - {menge: 1, name: "orange"}
+  - {name: "plain flour", hinweis: "for dusting"}
+  - {menge: 250, einheit: "g", name: "puff pastry"}
+  - {gruppe: "Optional"}
+  - {name: "crème fraîche"}
+  - {name: "vanilla ice cream and a few tbsp desiccated coconut"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Statt Bananen gehen auch Äpfel oder Birnen. Vorsicht beim Stürzen, heißes Karamell verbrennt stark.
+Apples or pears work too. Hot caramel burns badly, so protect your hand when turning it out.
 
-1. Ofen auf 180 °C vorheizen. Butter in Würfeln in eine stabile, tiefe Backform (etwa 19 × 30 cm) geben und bei kleiner Hitze auf dem Herd schmelzen.
-2. Zucker dazugeben und unter ständigem Rühren etwa 5 Minuten zu goldenem Karamell kochen.
-3. Bananen schälen, längs halbieren und auf das Karamell legen. Vom Herd nehmen, mit Zimt bestreuen und die Schale einer halben Orange darüberreiben.
-4. Blätterteig auf bemehlter Fläche etwa 0,5 cm dick auf Formgröße ausrollen, über die Bananen legen und an den Rändern gut einschlagen. Ein paarmal einstechen.
-5. Im oberen Ofenteil 25–30 Minuten goldbraun backen.
-6. Sofort stürzen: Hand mit einem Tuch schützen, Platte auflegen und umdrehen. Sonst klebt es fest.
-7. Mit Crème fraîche (mit restlicher Orangenschale verrührt) oder mit Vanilleeis, das in Kokosraspeln gewälzt wurde, sofort servieren.
+1. Heat the oven to 180°C. Melt the cubed butter in a sturdy deep tray (about 19 x 30cm) over low heat on the hob.
+2. Add the sugar and stir constantly for about 5 minutes until golden and caramelised.
+3. Halve the bananas lengthways and lay them on the caramel. Off the heat, sprinkle with cinnamon and grate over the zest of half the orange.
+4. Roll the pastry on a floured surface to the size of the tray, about 0.5cm thick (rolling it from its side gives a lighter result). Lay it over the bananas, tuck in the edges and prick a few times.
+5. Bake at the top of the oven for 25–30 minutes until golden.
+6. Turn out straight away: cover your hand with a tea towel, put a board on top and flip.
+7. Serve at once with crème fraîche mixed with the remaining orange zest, or with ice cream rolled in coconut.

@@ -1,32 +1,30 @@
 ---
-title: Chilaquiles rojos (mexikanisch)
+title: Chilaquiles Rojos
 kategorie: Vegetarisch
 portionen: 4
-portionen_text: Portionen
+portionen_text: raciones
 zeit: 40
 quelle: "guiaderecetas.com (Cinthia Mongelos)"
 zutaten:
-  - {menge: 10, name: "Mais-Tortillas", hinweis: "in je 5–6 Stücke geschnitten"}
-  - {name: "Maiskeimöl", hinweis: "zum Frittieren"}
-  - {menge: 500, einheit: "ml", name: "Wasser"}
-  - {menge: 3, name: "Tomaten"}
-  - {menge: 7, name: "Serrano-Chilis", hinweis: "nach gewünschter Schärfe"}
-  - {menge: 0.25, name: "Zwiebel"}
-  - {menge: 3, name: "Knoblauchzehen"}
-  - {menge: 1, einheit: "kleines Bund", name: "Epazote"}
-  - {menge: 1, einheit: "TL", name: "Hühnerbrühepulver"}
-  - {name: "Salz und Pfeffer"}
-  - {gruppe: "Zum Servieren"}
-  - {name: "Zwiebelringe, Queso fresco, Crema (saure Sahne)"}
-  - {name: "Refried Beans", hinweis: "nach Belieben"}
+  - {menge: 10, name: "tortillas", hinweis: "en 5 ó 6 pedazos cada una, doradas en aceite de maíz"}
+  - {name: "aceite de maíz"}
+  - {menge: 0.5, einheit: "litro", name: "agua"}
+  - {menge: 3, name: "jitomates"}
+  - {menge: 7, name: "chiles serranos", hinweis: "o al gusto"}
+  - {menge: 0.25, name: "cebolla"}
+  - {menge: 3, name: "dientes de ajo"}
+  - {name: "un manojito de epazote"}
+  - {menge: 1, einheit: "cucharadita", name: "caldo de pollo en polvo"}
+  - {name: "sal y pimienta al gusto"}
+  - {gruppe: "Para servir"}
+  - {name: "cebolla rebanada, queso fresco, crema"}
+  - {name: "frijoles refritos", hinweis: "negros o bayos"}
 ---
-Originalrezept auf Spanisch, hier übersetzt. Die Portionenzahl ist geschätzt. Mit Hühnerbrühe nicht ganz vegetarisch.
+Las raciones son una estimación. Para chilaquiles verdes se usan tomates verdes en lugar de jitomates.
 
-1. Tortillastücke in reichlich Öl goldbraun frittieren und in einem Sieb abtropfen lassen.
-2. Tomaten etwa 30 Sekunden im Wasser kochen, häuten und mit den Chilis zurück ins Wasser geben und kochen.
-3. Tomaten und Chilis mit Zwiebel und Knoblauch im Kochwasser pürieren. Die Sauce soll flüssig sein, nicht dick.
-4. Die Sauce in wenig Öl in einer Pfanne anbraten, Epazote dazugeben und mit Salz, Pfeffer und Brühepulver würzen.
-5. Wenn die Sauce kocht, die Tortillas hineingeben: nur Sekunden für knusprige Chilaquiles, länger für weiche.
-6. Mit Zwiebelringen, zerbröseltem Käse und Crema servieren.
-
-**Variante grün:** statt roter Tomaten grüne Tomatillos. **Überbacken (nach Epicurious):** frittierte Tortillas abwechselnd mit Tomatensauce (Dosentomaten, Zwiebel, Knoblauch, Jalapeños püriert und 5 Minuten gebraten), etwas Brühe und geriebenem Monterey Jack schichten, mit Käse abschließen und abgedeckt bei 175 °C 20 Minuten backen, mit Crema beträufeln.
+1. Dorar los pedazos de tortilla en suficiente aceite y escurrirlos.
+2. Hervir los jitomates en el agua unos 30 segundos, pelarlos y volver a hervirlos junto con los chiles.
+3. Licuar jitomates y chiles con la cebolla y el ajo en el agua de la cocción. La salsa debe quedar caldosa, no espesa.
+4. Sofreír la salsa en poco aceite, añadir el epazote y sazonar con sal, pimienta y el caldo en polvo.
+5. Con la salsa hirviendo, añadir las tortillas: unos segundos para chilaquiles crujientes, más tiempo para que se ablanden.
+6. Servir con cebolla, queso fresco espolvoreado y crema, acompañados de frijoles refritos.

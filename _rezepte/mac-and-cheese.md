@@ -1,30 +1,31 @@
 ---
-title: Mac ’n’ Cheese mit Tomaten und Knusperbröseln
+title: Mac 'n' cheese
 kategorie: Pasta
 portionen: 8
-portionen_text: Portionen
+portionen_text: servings
 zeit: 60
-quelle: "Jamie Oliver: Jamie’s America"
+quelle: "Jamie Oliver: Jamie's America"
 zutaten:
-  - {menge: 600, einheit: "g", name: "Makkaroni"}
-  - {menge: 45, einheit: "g", name: "Butter"}
-  - {menge: 3, einheit: "EL", name: "Mehl", hinweis: "gehäuft"}
-  - {menge: 10, name: "Knoblauchzehen", hinweis: "in feinen Scheiben"}
-  - {menge: 6, name: "frische Lorbeerblätter"}
-  - {menge: 1, einheit: "l", name: "fettarme Milch"}
-  - {menge: 8, name: "Tomaten"}
-  - {menge: 150, einheit: "g", name: "Cheddar", hinweis: "gerieben"}
-  - {menge: 100, einheit: "g", name: "Parmesan", hinweis: "gerieben"}
-  - {name: "einige Zweige Thymian"}
-  - {menge: 3, einheit: "große Handvoll", name: "frische Brotbrösel"}
-  - {name: "Olivenöl, Meersalz, Pfeffer"}
-  - {name: "Worcestersauce und Muskat", hinweis: "nach Belieben"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 45, einheit: "g", name: "butter"}
+  - {menge: 3, einheit: "heaped tbsp", name: "plain flour"}
+  - {menge: 10, name: "cloves of garlic", hinweis: "finely sliced"}
+  - {menge: 6, name: "fresh bay leaves"}
+  - {menge: 1, einheit: "litre", name: "semi-skimmed milk"}
+  - {menge: 600, einheit: "g", name: "dried macaroni"}
+  - {menge: 8, name: "tomatoes"}
+  - {menge: 150, einheit: "g", name: "Cheddar cheese", hinweis: "freshly grated"}
+  - {menge: 100, einheit: "g", name: "Parmesan cheese", hinweis: "freshly grated"}
+  - {name: "a few sprigs of fresh thyme"}
+  - {name: "Worcestershire sauce and nutmeg", hinweis: "optional"}
+  - {menge: 3, einheit: "big handfuls", name: "fresh breadcrumbs"}
+  - {name: "olive oil"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Reicht für 8 bis 10 Portionen. Dazu passt ein grüner Salat.
+Serves 8–10. Balance it with a green salad.
 
-1. Salzwasser aufsetzen. Butter in einem großen ofenfesten Topf bei kleiner Hitze schmelzen, Mehl einrühren und bei mittlerer Hitze zu einer Mehlschwitze rühren.
-2. Knoblauch dazugeben und unter Rühren goldgelb und klebrig werden lassen. Lorbeer dazugeben und die Milch nach und nach glatt einrühren. Aufkochen und bei kleiner Hitze köcheln lassen. Ofen auf 220 °C vorheizen.
-3. Nudeln nach Packungsanleitung kochen. Tomaten grob hacken, salzen und pfeffern.
-4. Nudeln abgießen, sofort in die Sauce geben und vom Herd nehmen. Käse, Tomaten und Thymianblätter unterrühren, nach Wunsch Worcester und Muskat. Kräftig abschmecken. Die Masse soll eher zu flüssig sein, sie dickt im Ofen nach.
-5. Im Topf oder in einer tiefen Form 30 Minuten goldbraun backen.
-6. Inzwischen Brösel und Thymian mit etwas Olivenöl in einer Pfanne knusprig rösten und zum Bestreuen dazu reichen.
+1. Put a large pan of salted water on. Melt the butter in a large ovenproof pan over low heat, stir in the flour and turn to medium to make a roux.
+2. Add the garlic and keep stirring until golden and sticky. Add the bay leaves and whisk in the milk a little at a time. Bring to the boil, then simmer gently. Heat the oven to 220°C.
+3. Cook the pasta. Roughly chop the tomatoes and season them.
+4. Drain the pasta straight into the sauce and take it off the heat. Stir in the cheeses, tomatoes and thyme leaves, plus Worcestershire and nutmeg if you like. Season well; it should be slightly too wet as it thickens in the oven.
+5. Bake in the pan or a deep dish for 30 minutes until golden and bubbling.
+6. Meanwhile toss the breadcrumbs and thyme in a pan with some olive oil until crunchy and golden, and serve them alongside for sprinkling.

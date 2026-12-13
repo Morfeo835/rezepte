@@ -1,25 +1,23 @@
 ---
-title: Hasselback-Kartoffeln
+title: Fabienne's Hasselback Potatoes
 kategorie: Beilagen
 portionen: 6
-portionen_text: Portionen
+portionen_text: servings
 zeit: 75
 quelle: "allrecipes.com (Fabienne Riesen)"
 zutaten:
-  - {menge: 6, name: "festkochende Kartoffeln", hinweis: "z. B. Yukon Gold"}
-  - {menge: 60, einheit: "ml", name: "Olivenöl"}
-  - {menge: 1, name: "Knoblauchzehe", hinweis: "gepresst"}
-  - {menge: 1, einheit: "TL", name: "Paprikapulver"}
-  - {menge: 1, einheit: "TL", name: "getrockneter Oregano"}
-  - {menge: 0.25, einheit: "TL", name: "Selleriesalz"}
-  - {menge: 1, einheit: "EL", name: "Parmesan", hinweis: "gerieben"}
+  - {menge: 6, name: "Yukon Gold potatoes"}
+  - {menge: 0.25, einheit: "cup", name: "olive oil"}
+  - {menge: 1, name: "clove garlic", hinweis: "pressed"}
+  - {menge: 1, einheit: "tsp", name: "paprika"}
+  - {menge: 1, einheit: "tsp", name: "dried oregano"}
+  - {menge: 0.25, einheit: "tsp", name: "celery salt"}
+  - {menge: 1, einheit: "tbsp", name: "grated Parmesan cheese"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
+1. Heat the oven to 425°F (220°C).
+2. Slice each potato thinly, stopping just short of cutting through. Setting the potato in a large spoon helps as a guide.
+3. Whisk the oil, garlic, paprika, oregano and celery salt, shake with the potatoes in a resealable bag, then put the potatoes in a baking dish. Keep the leftover oil. Sprinkle with Parmesan.
+4. Bake about 30 minutes until the layers start to separate. Brush with the reserved oil, easing the slices apart.
+5. Bake 30–40 minutes more until crisp at the edges and tender inside.
 
-1. Ofen auf 220 °C vorheizen.
-2. Jede Kartoffel in dünnen Abständen einschneiden, ohne ganz durchzuschneiden. Tipp: Kartoffel in einen großen Löffel legen, dann stoppt das Messer rechtzeitig.
-3. Öl, Knoblauch, Paprika, Oregano und Selleriesalz verquirlen, mit den Kartoffeln in einen Beutel geben und gut schütteln. Kartoffeln in eine Form legen, das restliche Öl aufheben, mit Parmesan bestreuen.
-4. Etwa 30 Minuten backen, bis sich die Scheiben öffnen. Mit dem restlichen Öl bestreichen und die Scheiben etwas auseinanderziehen.
-5. Weitere 30–40 Minuten backen, bis die Ränder knusprig sind.
-
-Noch aromatischer: die Kartoffeln über Nacht im gewürzten Beutel lassen.
+For more flavour, leave the potatoes in the seasoned bag overnight.

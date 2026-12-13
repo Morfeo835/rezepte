@@ -1,38 +1,36 @@
 ---
-title: Griechischer Lammbraten mit Kartoffeln
+title: Greek-style roast lamb and potatoes
 kategorie: Lamm
 portionen: 8
-portionen_text: Personen
+portionen_text: servings
 zeit: 150
 zutaten:
-  - {menge: 2, einheit: "kg", name: "Lammkeule", hinweis: "mit Knochen"}
-  - {menge: 3, name: "Knoblauchzehen", hinweis: "in Scheiben"}
-  - {menge: 2, einheit: "kg", name: "Kartoffeln"}
-  - {menge: 4, einheit: "EL", name: "Olivenöl"}
-  - {menge: 1, einheit: "EL", name: "getrockneter Oregano"}
-  - {menge: 2, einheit: "Zweige", name: "Rosmarin"}
-  - {menge: 2, einheit: "Zweige", name: "frischer Oregano"}
-  - {menge: 1, name: "Zitrone", hinweis: "Saft"}
-  - {menge: 250, einheit: "ml", name: "Lammfond"}
-  - {name: "Meersalz und Pfeffer"}
-  - {gruppe: "Griechischer Salat"}
-  - {menge: 1, name: "rote Zwiebel"}
-  - {menge: 2, name: "rote Paprika"}
-  - {menge: 1, name: "Salatgurke"}
-  - {menge: 450, einheit: "g", name: "Strauchtomaten"}
-  - {menge: 3, einheit: "EL", name: "Olivenöl"}
-  - {menge: 2, einheit: "EL", name: "Rotweinessig"}
-  - {menge: 0.5, einheit: "TL", name: "getrockneter Oregano"}
-  - {menge: 120, einheit: "g", name: "schwarze Oliven"}
-  - {menge: 150, einheit: "g", name: "Feta"}
+  - {menge: 2, einheit: "kg", name: "leg of lamb joint", hinweis: "bone-in"}
+  - {menge: 3, name: "garlic cloves", hinweis: "sliced"}
+  - {menge: 2, einheit: "kg", name: "potatoes", hinweis: "peeled, cut into large 5cm chunks"}
+  - {menge: 4, einheit: "tbsp", name: "extra-virgin olive oil"}
+  - {menge: 1, einheit: "tbsp", name: "dried Greek oregano"}
+  - {menge: 2, einheit: "sprigs", name: "rosemary", hinweis: "leaves finely chopped"}
+  - {menge: 2, einheit: "sprigs", name: "oregano", hinweis: "leaves chopped"}
+  - {menge: 1, name: "lemon", hinweis: "juice"}
+  - {menge: 250, einheit: "ml", name: "lamb stock"}
+  - {name: "sea salt and black pepper"}
+  - {gruppe: "For the Greek salad"}
+  - {menge: 1, name: "red onion", hinweis: "diced"}
+  - {menge: 2, name: "red peppers", hinweis: "diced"}
+  - {menge: 1, name: "cucumber", hinweis: "halved lengthways and sliced"}
+  - {menge: 450, einheit: "g", name: "ripe vine tomatoes", hinweis: "in wedges"}
+  - {menge: 3, einheit: "tbsp", name: "extra-virgin olive oil"}
+  - {menge: 2, einheit: "tbsp", name: "red wine vinegar"}
+  - {menge: 0.5, einheit: "tsp", name: "dried oregano"}
+  - {menge: 120, einheit: "g", name: "black olives"}
+  - {menge: 150, einheit: "g", name: "feta cheese", hinweis: "crumbled"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Lamm eine Stunde vorher aus dem Kühlschrank nehmen. Ofen auf 220 °C (Umluft 200 °C) vorheizen.
-2. Das Fleisch im Abstand von etwa 2 cm einschneiden und die Knoblauchscheiben hineinstecken.
-3. Kartoffeln schälen, in große Stücke schneiden und im Bräter verteilen. Mit 2 EL Öl, getrocknetem Oregano, Salz und Pfeffer würzen.
-4. Restliches Öl mit gehacktem Rosmarin und Oregano, Zitronensaft, Salz und Pfeffer verrühren.
-5. Lamm in die Mitte setzen, mit dem Zitronenöl beträufeln und 40 Minuten braten. Kartoffeln zwischendurch wenden.
-6. Ofen auf 200 °C (Umluft 180 °C) herunterschalten, Fond angießen und weitere 30 Minuten braten (Kerntemperatur 51–55 °C für rosa). Für durchgegartes Fleisch 15 Minuten länger.
-7. Für den Salat das Gemüse würfeln bzw. in Scheiben und Spalten schneiden, mit Öl, Essig, Oregano und Oliven mischen, Feta darüberbröseln und abschmecken.
-8. Lamm 20–30 Minuten abgedeckt ruhen lassen, Kartoffeln im ausgeschalteten Ofen warm halten. Aufschneiden und mit Kartoffeln und Salat servieren.
+1. Take the lamb out of the fridge an hour ahead. Heat the oven to 220°C (fan 200°C).
+2. Make small cuts in the meat about 2cm apart and push in the garlic slices.
+3. Spread the potatoes in a large roasting tray, drizzle with 2 tbsp oil, and season with dried oregano, salt and pepper.
+4. Stir the rest of the oil with the rosemary, fresh oregano, lemon juice and plenty of salt and pepper.
+5. Sit the lamb in the middle of the tray, pour the lemony oil over and roast for 40 minutes, turning the potatoes halfway.
+6. Lower the oven to 200°C (fan 180°C), pour the stock into the tray and roast another 30 minutes for medium-rare (51–55°C inside), or 15 minutes more for well done. Baste and turn the potatoes once or twice.
+7. For the salad, toss the vegetables with oil, vinegar, oregano and olives, then fold in the feta and season.
+8. Rest the lamb under foil for 20–30 minutes while the potatoes stay warm in the switched-off oven. Carve and serve with potatoes and salad.

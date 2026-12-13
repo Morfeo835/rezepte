@@ -1,21 +1,19 @@
 ---
-title: Tortillitas de camarones (Krabbenküchlein)
+title: Tortillitas de camarones
 kategorie: Fisch & Meeresfrüchte
 portionen: 4
-portionen_text: Personen
+portionen_text: personas
 zeit: 90
 zutaten:
-  - {menge: 350, einheit: "g", name: "Weizenmehl"}
-  - {menge: 150, einheit: "g", name: "Kichererbsenmehl"}
-  - {menge: 200, einheit: "g", name: "frische kleine Garnelen (camarones)"}
-  - {menge: 1, name: "Zwiebel"}
-  - {menge: 3, einheit: "EL", name: "Petersilie", hinweis: "gehackt"}
-  - {menge: 2, einheit: "Gläser", name: "Wasser"}
-  - {name: "reichlich Olivenöl", hinweis: "zum Ausbacken"}
+  - {menge: 350, einheit: "g", name: "harina"}
+  - {menge: 150, einheit: "g", name: "harina de garbanzo"}
+  - {menge: 200, einheit: "g", name: "camarones frescos"}
+  - {menge: 1, name: "cebolla"}
+  - {menge: 3, einheit: "cucharadas", name: "perejil"}
+  - {menge: 2, einheit: "vasos", name: "agua"}
+  - {name: "aceite de oliva abundante"}
 ---
-Originalrezept auf Spanisch, hier übersetzt.
-
-1. Beide Mehlsorten mischen, 2 Gläser Wasser dazugießen und mit dem Schneebesen zu einem sehr feinen Teig rühren.
-2. Zwiebel und Petersilie fein hacken und mit den Garnelen untermischen. 1 Stunde im Kühlschrank ruhen lassen.
-3. Reichlich Olivenöl erhitzen und mit einem Löffel kleine Portionen Teig hineingeben, sodass sie sich dünn verteilen.
-4. Goldbraun und knusprig ausbacken.
+1. Mezclar las dos harinas con 2 vasos de agua y batir con varillas hasta obtener una masa muy fina.
+2. Picar la cebolla y el perejil, añadirlos con los camarones, mezclar bien y dejar reposar 1 hora en la nevera.
+3. Calentar abundante aceite y verter cucharadas de masa para que se extiendan en tortillitas finas.
+4. Freír hasta que queden bien doradas y crujientes.

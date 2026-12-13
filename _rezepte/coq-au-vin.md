@@ -1,38 +1,37 @@
 ---
-title: Coq au vin
+title: Coq au vin (Chicken in red wine with onions, mushrooms and bacon)
 kategorie: Geflügel
 portionen: 4
-portionen_text: Personen
+portionen_text: people
 zeit: 90
 quelle: "Julia Child: Mastering the Art of French Cooking"
 zutaten:
-  - {menge: 1.3, einheit: "kg", name: "Hähnchen", hinweis: "in Teile zerlegt, 1,1–1,4 kg"}
-  - {menge: 100, einheit: "g", name: "magerer Speck am Stück"}
-  - {menge: 2, einheit: "EL", name: "Butter"}
-  - {menge: 0.5, einheit: "TL", name: "Salz"}
-  - {menge: 0.125, einheit: "TL", name: "Pfeffer"}
-  - {menge: 60, einheit: "ml", name: "Cognac"}
-  - {menge: 700, einheit: "ml", name: "junger kräftiger Rotwein", hinweis: "Burgunder, Beaujolais, Côtes du Rhône oder Chianti"}
-  - {menge: 360, einheit: "ml", name: "brauner Geflügel- oder Rinderfond", hinweis: "240–480 ml, bis das Huhn bedeckt ist"}
-  - {menge: 0.5, einheit: "EL", name: "Tomatenmark"}
-  - {menge: 2, name: "Knoblauchzehen", hinweis: "zerdrückt"}
-  - {menge: 0.25, einheit: "TL", name: "Thymian"}
-  - {menge: 1, name: "Lorbeerblatt"}
-  - {gruppe: "Beilagen im Topf"}
-  - {menge: 18, name: "kleine Perlzwiebeln", hinweis: "12–24, als glasierte Schmorzwiebeln"}
-  - {menge: 225, einheit: "g", name: "Champignons", hinweis: "in Butter gebraten"}
-  - {gruppe: "Zum Binden"}
-  - {menge: 3, einheit: "EL", name: "Mehl"}
-  - {menge: 2, einheit: "EL", name: "weiche Butter"}
-  - {name: "Petersilie"}
+  - {menge: 3.5, einheit: "oz", name: "chunk of lean bacon", hinweis: "3 to 4 oz"}
+  - {menge: 2, einheit: "Tb", name: "butter"}
+  - {menge: 2.75, einheit: "lbs", name: "cut-up frying chicken", hinweis: "2½ to 3 lbs"}
+  - {menge: 0.5, einheit: "tsp", name: "salt"}
+  - {menge: 0.125, einheit: "tsp", name: "pepper"}
+  - {menge: 0.25, einheit: "cup", name: "cognac"}
+  - {menge: 3, einheit: "cups", name: "young, full-bodied red wine", hinweis: "Burgundy, Beaujolais, Côtes du Rhône or Chianti"}
+  - {menge: 1.5, einheit: "cups", name: "brown chicken stock or beef bouillon", hinweis: "1 to 2 cups"}
+  - {menge: 0.5, einheit: "Tb", name: "tomato paste"}
+  - {menge: 2, name: "cloves garlic", hinweis: "mashed"}
+  - {menge: 0.25, einheit: "tsp", name: "thyme"}
+  - {menge: 1, name: "bay leaf"}
+  - {menge: 18, name: "brown-braised onions", hinweis: "12 to 24"}
+  - {menge: 0.5, einheit: "lb", name: "sautéed mushrooms"}
+  - {gruppe: "For the sauce"}
+  - {menge: 3, einheit: "Tb", name: "flour"}
+  - {menge: 2, einheit: "Tb", name: "softened butter"}
+  - {name: "sprigs of fresh parsley"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Reicht für 4 bis 6 Personen. Zwiebeln und Pilze gibt es als eigene Rezepte in der Sammlung. Dazu Petersilienkartoffeln.
+For 4 to 6 people. The onions and mushrooms are separate cards in this collection. Traditionally served with parsley potatoes.
 
-1. Schwarte vom Speck entfernen, Speck in Streifen schneiden, 10 Minuten in 2 l Wasser köcheln, kalt abspülen und trocknen.
-2. Speck in der Butter in einem schweren Schmortopf langsam leicht bräunen und herausnehmen.
-3. Hähnchenteile gut trocken tupfen und im heißen Fett rundum bräunen. Salzen, pfeffern, Speck zurückgeben und zugedeckt bei kleiner Hitze 10 Minuten garen, einmal wenden.
-4. Deckel abnehmen, Cognac angießen und vorsichtig anzünden (Gesicht abwenden). Den Topf schwenken, bis die Flammen erlöschen.
-5. Wein angießen und so viel Fond, dass das Huhn bedeckt ist. Tomatenmark, Knoblauch und Kräuter einrühren, aufkochen und zugedeckt 25–30 Minuten leise köcheln, bis das Huhn gar ist (klarer Saft beim Einstechen). Huhn herausnehmen. Inzwischen Zwiebeln und Pilze zubereiten.
-6. Die Flüssigkeit entfetten und bei starker Hitze auf etwa 550 ml einkochen. Abschmecken und Lorbeer entfernen.
-7. Butter und Mehl zu einer glatten Paste verkneten und mit dem Schneebesen in die heiße Sauce rühren. 1–2 Minuten köcheln, bis sie einen Löffel leicht überzieht.
-8. Huhn in den Topf legen, Zwiebeln und Pilze dazugeben und mit Sauce begießen. Vor dem Servieren zugedeckt 4–5 Minuten sanft erhitzen und mit Petersilie garnieren. Lässt sich gut vorbereiten.
+1. Cut the rind off the bacon, cut into lardons, simmer 10 minutes in 2 quarts of water, rinse and dry.
+2. Brown the bacon slowly in the butter in a heavy casserole and lift it out.
+3. Dry the chicken thoroughly and brown it in the hot fat. Season, return the bacon, cover and cook slowly for 10 minutes, turning once.
+4. Uncover, pour in the cognac and light it (keep your face away). Shake the pan until the flames die down.
+5. Add the wine and just enough stock to cover. Stir in tomato paste, garlic and herbs, bring to a simmer, cover and cook slowly for 25–30 minutes until the juices run clear yellow. Take out the chicken. Prepare onions and mushrooms meanwhile.
+6. Skim the fat from the liquid, then boil it down rapidly to about 2¼ cups. Season and discard the bay leaf.
+7. Blend flour and butter to a smooth paste (beurre manié) and whisk it into the hot liquid. Simmer a minute or two until the sauce lightly coats a spoon.
+8. Put the chicken back with the onions and mushrooms and baste with the sauce. Shortly before serving, simmer covered for 4–5 minutes. Garnish with parsley.

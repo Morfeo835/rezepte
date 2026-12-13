@@ -1,24 +1,22 @@
 ---
-title: Farfalle Carbonara mit Erbsen und Minze
+title: Farfalle with carbonara and spring peas
 kategorie: Pasta
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 20
-quelle: "Jamie Oliver: Jamie’s Dinners"
+quelle: "Jamie Oliver: Jamie's Dinners"
 zutaten:
-  - {menge: 455, einheit: "g", name: "Farfalle"}
-  - {menge: 12, einheit: "Scheiben", name: "Pancetta oder Räucherspeck", hinweis: "grob geschnitten"}
-  - {menge: 3, einheit: "Handvoll", name: "Erbsen", hinweis: "frisch oder TK"}
-  - {menge: 1, name: "Ei"}
-  - {menge: 100, einheit: "ml", name: "Crème double", hinweis: "oder Sahne"}
-  - {menge: 2, einheit: "Zweige", name: "Minze"}
-  - {menge: 2, einheit: "Handvoll", name: "Parmesan", hinweis: "frisch gerieben"}
-  - {name: "Meersalz und Pfeffer"}
+  - {menge: 455, einheit: "g", name: "farfalle"}
+  - {menge: 1, name: "egg", hinweis: "free-range or organic"}
+  - {menge: 100, einheit: "ml", name: "double cream"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 12, einheit: "rashers", name: "pancetta or smoked streaky bacon", hinweis: "roughly sliced"}
+  - {menge: 3, einheit: "handfuls", name: "fresh podded or frozen peas"}
+  - {menge: 2, einheit: "sprigs", name: "fresh mint"}
+  - {menge: 2, einheit: "handfuls", name: "Parmesan", hinweis: "freshly grated"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Farfalle in reichlich Salzwasser nach Packungsanleitung kochen. Ei mit Sahne, Salz und Pfeffer verquirlen. Speck in einer zweiten Pfanne knusprig braten.
-2. Die Erbsen in den letzten 1½ Minuten zu den Nudeln geben. Abgießen und etwas Kochwasser aufheben.
-3. Nudeln zum Speck geben und den Großteil der fein geschnittenen Minze unterrühren.
-4. Die Eiersahne unterrühren, solange die Nudeln noch heiß sind. Die Hitze gart das Ei zu einer seidigen Sauce, ohne dass es stockt. Bei Bedarf mit Kochwasser lockern.
-5. Abschmecken, mit Parmesan und restlicher Minze bestreuen und sofort servieren.
+1. Cook the farfalle in salted boiling water. Whisk the egg with the cream, salt and pepper. Fry the pancetta in a second pan until crisp and golden.
+2. Add the peas to the pasta for the last 1½ minutes. Drain, keeping a little of the cooking water.
+3. Add the pasta to the pancetta and stir in most of the mint, finely sliced.
+4. Stir in the egg and cream while the pasta is still hot; its heat cooks the egg into a silky sauce without scrambling it. Loosen with a little cooking water if needed.
+5. Season, sprinkle with Parmesan and the rest of the mint and serve straight away.

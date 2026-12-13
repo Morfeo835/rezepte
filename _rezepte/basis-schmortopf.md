@@ -1,39 +1,39 @@
 ---
-title: Einfacher Schmortopf in vier Varianten
+title: Basic stew (four ways)
 kategorie: Suppen & Eintöpfe
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 200
 quelle: "Jamie Oliver"
 zutaten:
-  - {gruppe: "Grundzutaten"}
-  - {menge: 2, einheit: "Stangen", name: "Staudensellerie"}
-  - {menge: 2, name: "mittelgroße Zwiebeln"}
-  - {menge: 2, name: "Karotten"}
-  - {menge: 1, einheit: "EL", name: "Mehl", hinweis: "gehäuft"}
-  - {menge: 1, einheit: "Dose", name: "gehackte Tomaten", hinweis: "400 g"}
-  - {name: "Olivenöl, Meersalz, Pfeffer"}
-  - {gruppe: "Variante Rind und Bier (3 Std.)"}
-  - {menge: 500, einheit: "g", name: "Rindergulasch", hinweis: "in 2-cm-Würfeln"}
-  - {menge: 500, einheit: "ml", name: "Ale, Guinness oder Stout"}
-  - {menge: 3, name: "Lorbeerblätter"}
-  - {gruppe: "Variante Hähnchen und Weißwein (1½ Std.)"}
-  - {menge: 500, einheit: "g", name: "Hähnchenschenkel", hinweis: "ohne Haut und Knochen, gewürfelt"}
-  - {menge: 500, einheit: "ml", name: "Weißwein"}
-  - {menge: 3, einheit: "Zweige", name: "Thymian"}
-  - {gruppe: "Variante Schwein und Cidre (2½ Std.)"}
-  - {menge: 500, einheit: "g", name: "Schweinegulasch"}
-  - {menge: 500, einheit: "ml", name: "halbtrockener Cidre"}
-  - {menge: 3, einheit: "Zweige", name: "Salbei"}
-  - {gruppe: "Variante Lamm und Rotwein (2½ Std.)"}
-  - {menge: 500, einheit: "g", name: "Lammgulasch"}
-  - {menge: 500, einheit: "ml", name: "Rotwein"}
-  - {menge: 3, einheit: "Zweige", name: "Rosmarin"}
+  - {gruppe: "For each stew"}
+  - {menge: 2, einheit: "sticks", name: "celery"}
+  - {menge: 2, name: "medium onions"}
+  - {menge: 2, name: "carrots"}
+  - {menge: 1, einheit: "heaped tbsp", name: "plain flour"}
+  - {menge: 1, einheit: "x 400g tin", name: "chopped tomatoes"}
+  - {name: "olive oil, sea salt, black pepper"}
+  - {gruppe: "Beef and ale (3 hours)"}
+  - {menge: 500, einheit: "g", name: "diced stewing beef"}
+  - {menge: 500, einheit: "ml", name: "ale, Guinness or stout"}
+  - {menge: 3, name: "bay leaves"}
+  - {gruppe: "Chicken and white wine (1½ hours)"}
+  - {menge: 500, einheit: "g", name: "diced boneless skinless chicken thighs"}
+  - {menge: 500, einheit: "ml", name: "white wine"}
+  - {menge: 3, einheit: "sprigs", name: "fresh thyme"}
+  - {gruppe: "Pork and cider (2½ hours)"}
+  - {menge: 500, einheit: "g", name: "diced stewing pork"}
+  - {menge: 500, einheit: "ml", name: "medium-dry cider"}
+  - {menge: 3, einheit: "sprigs", name: "fresh sage"}
+  - {gruppe: "Lamb and red wine (2½ hours)"}
+  - {menge: 500, einheit: "g", name: "diced stewing lamb"}
+  - {menge: 500, einheit: "ml", name: "red wine"}
+  - {menge: 3, einheit: "sprigs", name: "fresh rosemary"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Reicht für 4 bis 6 Personen. Grundzutaten plus **eine** Variante. Das Fleisch wird nicht angebraten, das ist laut Jamie nicht nötig. Nur die Grundzutaten und die gewählte Variante einkaufen.
+Serves 4–6. Use the base ingredients plus one of the four options. Cut the meat into roughly 2cm cubes; it doesn't need browning first.
 
-1. Wer im Ofen schmort, heizt auf 180 °C vor.
-2. Sellerie, Zwiebeln und Karotten grob schneiden und mit den Kräutern der Variante und etwas Olivenöl im Schmortopf bei mittlerer Hitze 10 Minuten braten.
-3. Fleisch und Mehl dazugeben, mit Bier, Wein oder Cidre und den Tomaten auffüllen. Gut umrühren, mit 1 TL Meersalz und Pfeffer würzen.
-4. Aufkochen, Deckel auflegen und auf dem Herd leise köcheln oder im Ofen garen, je nach Variante 1½ bis 3 Stunden.
-5. Die letzte halbe Stunde ohne Deckel garen, bei Bedarf etwas Wasser dazugeben. Lorbeer und Kräuterstiele entfernen und abschmecken.
+1. If using the oven, heat it to 180°C.
+2. Roughly chop the celery, onions and carrots. Fry them with your chosen herb and a couple of lugs of oil in a casserole over medium heat for 10 minutes.
+3. Add the meat and flour, then the alcohol and tomatoes. Stir, season with about 1 tsp sea salt and some pepper.
+4. Bring to the boil, cover and simmer gently on the hob or cook in the oven for the time given for your option.
+5. Take the lid off for the last half hour, adding a splash of water if it looks dry. Remove bay leaves or herb stalks and check the seasoning.

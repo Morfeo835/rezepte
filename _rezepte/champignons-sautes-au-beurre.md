@@ -1,21 +1,20 @@
 ---
-title: Gebratene Champignons (Champignons sautés au beurre)
+title: Champignons sautés au beurre (Sautéed mushrooms)
 kategorie: Beilagen
 portionen: 1
-portionen_text: × Rezept
+portionen_text: × recipe
 zeit: 10
 quelle: "Julia Child: Mastering the Art of French Cooking"
 zutaten:
-  - {menge: 225, einheit: "g", name: "frische Champignons", hinweis: "gewaschen, gut getrocknet"}
-  - {menge: 2, einheit: "EL", name: "Butter"}
-  - {menge: 1, einheit: "EL", name: "Öl"}
-  - {menge: 1.5, einheit: "EL", name: "Schalotten oder Frühlingszwiebeln", hinweis: "1–2 EL, fein gehackt, optional"}
-  - {name: "Salz und Pfeffer"}
+  - {menge: 2, einheit: "Tb", name: "butter"}
+  - {menge: 1, einheit: "Tb", name: "oil"}
+  - {menge: 0.5, einheit: "lb", name: "fresh mushrooms", hinweis: "washed, well dried; whole if small, sliced or quartered if large"}
+  - {menge: 1.5, einheit: "Tb", name: "minced shallots or green onions", hinweis: "1 to 2 Tb, optional"}
+  - {name: "salt and pepper"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Damit die Pilze bräunen statt im eigenen Saft zu dünsten: Pilze trocken, Butter sehr heiß, Pfanne nicht überfüllen. Größere Mengen in mehreren Portionen braten.
+The mushrooms should brown and not give off their juice: they must be dry, the butter very hot and the pan not crowded. Do large amounts in batches.
 
-1. Kleine Pilze ganz lassen, große vierteln oder in Scheiben schneiden.
-2. Butter und Öl in einer Pfanne bei starker Hitze erhitzen. Sobald der Butterschaum nachlässt, die Pilze hineingeben.
-3. 4–5 Minuten schwenken. Erst saugen die Pilze das Fett auf, nach 2–3 Minuten tritt es wieder aus und sie beginnen zu bräunen. Sobald sie leicht gebräunt sind, vom Herd nehmen.
-4. Nach Wunsch Schalotten dazugeben und bei mittlerer Hitze 2 Minuten mitbraten.
-5. Erst kurz vor dem Servieren würzen. Lässt sich gut vorbereiten und aufwärmen.
+1. Heat the butter and oil in a 10-inch skillet over high heat. As soon as the foam begins to subside, add the mushrooms.
+2. Toss and shake the pan for 4–5 minutes. They first absorb the fat; after 2–3 minutes it reappears and they start to brown. Take off the heat as soon as they are lightly browned.
+3. If using, toss in the shallots and sauté 2 more minutes over moderate heat.
+4. Season just before serving. They can be cooked ahead and reheated.

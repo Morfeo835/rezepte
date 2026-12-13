@@ -1,27 +1,28 @@
 ---
-title: Spaghetti-Kuchen mit Spinat und Käse
+title: Special spaghetti cake
 kategorie: Pasta
 portionen: 8
-portionen_text: Portionen
+portionen_text: servings
 zeit: 60
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 400, einheit: "g", name: "gekochte Spaghetti", hinweis: "frisch gekocht"}
-  - {menge: 600, einheit: "ml", name: "Crème double", hinweis: "oder Sahne"}
-  - {menge: 4, name: "große Eier"}
-  - {menge: 100, einheit: "g", name: "kräftiger Cheddar", hinweis: "gerieben"}
-  - {menge: 100, einheit: "g", name: "kräftiger Käse", hinweis: "z. B. Brie, Stilton, Ziegenkäse, gewürfelt"}
-  - {menge: 2, einheit: "große Handvoll", name: "Babyspinat", hinweis: "grob gehackt"}
-  - {menge: 1, name: "rote Chilischote", hinweis: "entkernt, fein gehackt"}
-  - {menge: 140, einheit: "g", name: "getrocknete Tomaten in Öl", hinweis: "½ Glas, abgetropft, gehackt"}
-  - {name: "ein Stück Butter"}
-  - {name: "einige Zweige Salbei"}
-  - {name: "Olivenöl, Meersalz, Pfeffer"}
+  - {menge: 600, einheit: "ml", name: "double cream"}
+  - {menge: 4, name: "large eggs", hinweis: "free-range or organic"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 100, einheit: "g", name: "mature Cheddar cheese", hinweis: "grated"}
+  - {menge: 100, einheit: "g", name: "mixed smelly cheese", hinweis: "e.g. Brie, Stilton or goat's cheese, cubed"}
+  - {menge: 2, einheit: "large handfuls", name: "baby spinach", hinweis: "roughly chopped"}
+  - {menge: 1, name: "fresh red chilli", hinweis: "deseeded and finely chopped"}
+  - {menge: 0.5, einheit: "x 280g jar", name: "sun-dried tomatoes in oil", hinweis: "drained, chopped"}
+  - {menge: 400, einheit: "g", name: "just-cooked spaghetti"}
+  - {name: "a knob of butter"}
+  - {name: "a few sprigs of fresh sage", hinweis: "leaves picked"}
+  - {name: "olive oil"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Reicht für 8 bis 10 Portionen. Gebraucht wird eine ofenfeste Pfanne von etwa 28 cm.
+Serves 8–10. You need an ovenproof frying pan about 11 inches across. A lighter, vegetarian take on tetrazzini.
 
-1. Ofen auf 180 °C vorheizen. Sahne und Eier mit Salz und Pfeffer verquirlen. Cheddar, den Großteil des Würfelkäses, Spinat, Chili, getrocknete Tomaten und Spaghetti vorsichtig untermischen.
-2. Butter in der Pfanne schmelzen und den Boden damit überziehen. Die Masse einfüllen und gleichmäßig verteilen.
-3. 30 Minuten backen, bis die Oberfläche knusprig wird.
-4. Mit einem Löffelrücken kleine Mulden eindrücken. Salbeiblätter in etwas Öl wenden und je eins mit einem Würfel des restlichen Käses in jede Mulde setzen.
-5. Weitere 10 Minuten knusprig backen, kurz ruhen lassen und in Stücke schneiden. Dazu ein grüner Salat.
+1. Heat the oven to 180°C. Beat the cream and eggs with salt and pepper. Stir in the Cheddar, most of the smelly cheese, the spinach, chilli, tomatoes and spaghetti.
+2. Melt the butter in the pan and swirl to coat. Pour in the mixture and shake it level.
+3. Bake 30 minutes until it starts to crisp on top.
+4. Press small dips into the top with a spoon. Toss the sage in a little oil and press a leaf into each dip with a cube of the remaining cheese.
+5. Bake 10 more minutes until crisp, rest a few minutes and serve in wedges with a green salad.

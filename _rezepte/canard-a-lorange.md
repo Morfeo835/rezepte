@@ -1,29 +1,27 @@
 ---
-title: Entenbrust mit Orangensauce (Canard à l’orange)
+title: Canard à l'Orange (Duck With Orange)
 kategorie: Geflügel
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 45
 quelle: "food.com (English_Rose)"
 zutaten:
-  - {menge: 4, name: "Entenbrüste"}
-  - {menge: 1, einheit: "EL", name: "Butter"}
-  - {menge: 1, name: "Knoblauchzehe", hinweis: "zerdrückt"}
-  - {name: "junger Blattspinat"}
-  - {name: "Salz und schwarzer Pfeffer"}
-  - {gruppe: "Sauce"}
-  - {menge: 1.5, einheit: "TL", name: "brauner Zucker"}
-  - {menge: 60, einheit: "ml", name: "Weißweinessig"}
-  - {menge: 240, einheit: "ml", name: "Orangensaft"}
-  - {menge: 240, einheit: "ml", name: "kräftiger Hühnerfond"}
-  - {menge: 1, name: "Bio-Orange", hinweis: "Schale in feinen Streifen"}
-  - {menge: 2, name: "Orangen", hinweis: "Filets"}
+  - {menge: 4, name: "duck breasts"}
+  - {name: "salt and freshly ground black pepper"}
+  - {menge: 1, einheit: "tbsp", name: "butter"}
+  - {menge: 1, name: "garlic clove", hinweis: "crushed"}
+  - {name: "baby spinach leaves", hinweis: "washed"}
+  - {gruppe: "For the sauce"}
+  - {menge: 1.5, einheit: "tsp", name: "brown sugar"}
+  - {menge: 4, einheit: "tbsp", name: "white wine vinegar"}
+  - {menge: 1, einheit: "cup", name: "orange juice"}
+  - {menge: 1, einheit: "cup", name: "well-flavoured chicken stock"}
+  - {menge: 1, name: "orange", hinweis: "zest finely sliced"}
+  - {menge: 2, name: "oranges", hinweis: "segments"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Entenbrüste von überschüssigem Fett befreien und die Haut rautenförmig einschneiden.
-2. Für die Sauce Zucker und Essig aufkochen und einkochen, bis es zu karamellisieren beginnt. Orangensaft dazugeben, auf ein Drittel einkochen, Fond angießen und leise köcheln lassen.
-3. Ofen auf 200 °C vorheizen. Entenbrust salzen und pfeffern, in einer sehr heißen Pfanne auf der Hautseite goldbraun braten, wenden und 30 Sekunden weiterbraten. Im Ofen je nach Größe 4–5 Minuten garen, dann mit der Haut nach oben ruhen lassen.
-4. Butter erhitzen, Knoblauch und Spinat darin kurz zusammenfallen lassen, salzen und pfeffern.
-5. Orangenschale in die Sauce geben und kurz mitköcheln. Orangenfilets 15 Sekunden darin ziehen lassen.
-6. Spinat auf Teller geben, Entenbrust aufschneiden und darauf auffächern. Orangenfilets darum legen und die Sauce angießen.
+1. Trim excess fat from the duck and score the skin in a diamond pattern.
+2. For the sauce, boil the sugar and vinegar until it starts to caramelise. Add the orange juice, reduce to a third, add the stock and leave to simmer.
+3. Heat the oven to 400°F. Season the duck and sear skin side down in a very hot pan until golden, turn for 30 seconds, then finish in the oven for 4–5 minutes. Rest skin side up.
+4. Wilt the spinach in the butter with the garlic and season.
+5. Add the zest to the sauce and simmer a minute. Warm the orange segments in it for about 15 seconds.
+6. Put spinach on each plate, slice the duck and fan it on top, arrange the segments around and pour the sauce round the plate.

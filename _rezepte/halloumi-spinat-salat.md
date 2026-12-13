@@ -1,24 +1,24 @@
 ---
-title: Gegrillter Halloumi mit Spinat-Fenchel-Salat und gerösteten Kernen
+title: Grilled halloumi, spinach and toasted seed salad
 kategorie: Vegetarisch
 portionen: 2
-portionen_text: Personen
+portionen_text: servings
 zeit: 20
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 250, einheit: "g", name: "Halloumi", hinweis: "in 1-cm-Scheiben"}
-  - {menge: 1, einheit: "Handvoll", name: "Sonnenblumen- oder Kürbiskerne"}
-  - {menge: 2, name: "Karotten"}
-  - {menge: 1, name: "Fenchelknolle"}
-  - {menge: 2, einheit: "große Handvoll", name: "Babyspinat"}
-  - {menge: 100, einheit: "g", name: "frische Erbsen", hinweis: "ausgelöst"}
-  - {menge: 1, name: "Zitrone"}
-  - {name: "natives Olivenöl, Meersalz, Pfeffer"}
+  - {menge: 1, einheit: "handful", name: "sunflower or pumpkin seeds"}
+  - {menge: 2, name: "carrots", hinweis: "peeled"}
+  - {menge: 1, name: "fennel bulb", hinweis: "trimmed and halved"}
+  - {menge: 2, einheit: "large handfuls", name: "baby spinach leaves"}
+  - {menge: 100, einheit: "g", name: "fresh peas", hinweis: "podded"}
+  - {menge: 250, einheit: "g", name: "halloumi cheese", hinweis: "in 1cm slices"}
+  - {menge: 1, name: "lemon"}
+  - {name: "extra virgin olive oil, sea salt and pepper"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Ohne Halloumi geht auch kalter Mozzarella.
+No halloumi? Tear cold creamy mozzarella over the top instead.
 
-1. Kerne in einer trockenen Pfanne bei starker Hitze ein paar Minuten rösten, dabei bewegen.
-2. Karotten und Fenchel mit dem Sparschäler in dünne Streifen hobeln und mit Spinat und Erbsen in eine Schüssel geben.
-3. Halloumi in einer sehr heißen Pfanne oder Grillpfanne je Seite etwa 1 Minute braten.
-4. Salat mit Zitronensaft, etwa doppelt so viel Olivenöl, Salz und Pfeffer anmachen und abschmecken.
-5. Halloumi über den Salat zupfen und mit den Kernen bestreuen.
+1. Toast the seeds in a dry pan over high heat for a couple of minutes, moving them so they don't burn.
+2. Shave the carrots and fennel into thin ribbons with a speed peeler and put in a bowl with the spinach and peas.
+3. Cook the halloumi in a very hot pan or griddle for about a minute each side.
+4. Dress the salad with lemon juice, about twice as much olive oil, salt and pepper, and taste.
+5. Tear the halloumi over the salad and sprinkle with the seeds.

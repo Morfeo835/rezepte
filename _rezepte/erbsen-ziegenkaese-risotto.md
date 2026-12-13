@@ -1,27 +1,27 @@
 ---
-title: Erbsen-Ziegenkäse-Risotto
+title: Pea and goat's cheese risotto
 kategorie: Vegetarisch
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 40
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 400, einheit: "g", name: "Risottoreis"}
-  - {menge: 1, einheit: "l", name: "Gemüse- oder Hühnerbrühe"}
-  - {menge: 200, einheit: "g", name: "TK-Erbsen"}
-  - {menge: 150, einheit: "ml", name: "Weißwein"}
-  - {menge: 0.5, name: "Zwiebel", hinweis: "fein gehackt"}
-  - {menge: 100, einheit: "g", name: "durchwachsener Speck", hinweis: "in Streifen, optional"}
-  - {menge: 1, einheit: "Bund", name: "Thymian"}
-  - {menge: 70, einheit: "g", name: "Butter"}
-  - {menge: 115, einheit: "g", name: "krümeliger Ziegenkäse"}
-  - {menge: 115, einheit: "g", name: "Parmesan", hinweis: "frisch gerieben"}
-  - {name: "Meersalz und Pfeffer"}
+  - {menge: 1, einheit: "litre", name: "chicken or vegetable stock"}
+  - {menge: 70, einheit: "g", name: "butter"}
+  - {menge: 0.5, name: "onion", hinweis: "finely chopped"}
+  - {menge: 100, einheit: "g", name: "streaky bacon", hinweis: "in matchsticks"}
+  - {menge: 1, einheit: "bunch", name: "fresh thyme"}
+  - {menge: 400, einheit: "g", name: "risotto rice"}
+  - {menge: 150, einheit: "ml", name: "white wine"}
+  - {menge: 200, einheit: "g", name: "frozen peas"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 115, einheit: "g", name: "crumbly goat's cheese"}
+  - {menge: 115, einheit: "g", name: "Parmesan", hinweis: "freshly grated"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Vegetarisch: ohne Speck und mit Gemüsebrühe.
+Vegetarian: leave out the bacon and use vegetable stock.
 
-1. Brühe in einem Topf erhitzen. In einem zweiten Topf ein Stück Butter erhitzen, Zwiebel, Speck und Thymian etwa 8 Minuten braten, bis die Zwiebel weich, aber nicht gebräunt ist.
-2. Reis dazugeben und die Hitze erhöhen. Nach einer Minute, wenn er leicht glasig ist, den Wein angießen und rühren.
-3. Eine Kelle heiße Brühe und eine Prise Salz dazugeben und bei kräftigem Köcheln weiterrühren. Kellenweise weiter Brühe zugeben, jeweils erst, wenn die vorige aufgesogen ist.
-4. Die Erbsen in die Brühe geben, wenn noch etwa zwei Kellen übrig sind, und mit der Brühe einrühren. Garen, bis der Reis weich ist, aber noch Biss hat. Würzen.
-5. Vom Herd nehmen, die Hälfte des Ziegenkäses, restliche Butter und Parmesan einrühren. Mit dem restlichen Ziegenkäse bestreuen und sofort essen.
+1. Heat the stock. In another pan, melt a knob of the butter and fry the onion, bacon and thyme for about 8 minutes until soft but not coloured.
+2. Add the rice and turn up the heat. After a minute, when it looks translucent, add the wine and keep stirring.
+3. Add a ladle of stock and a pinch of salt, keep at a fairly high simmer and keep adding stock a ladle at a time, stirring, each time once the last has been absorbed.
+4. When a couple of ladles are left, put the peas into the stock and add them with it. Cook until the rice is soft with a slight bite. Season.
+5. Off the heat, stir in half the goat's cheese, the rest of the butter and the Parmesan. Scatter the remaining goat's cheese on top and eat straight away.

@@ -1,23 +1,21 @@
 ---
-title: Pappardelle mit schneller Tomatensauce
+title: Pappardelle with quick tomato sauce
 kategorie: Pasta
 portionen: 2
-portionen_text: Personen
+portionen_text: servings
 zeit: 20
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 250, einheit: "g", name: "frische Lasagneplatten", hinweis: "in Streifen geschnitten"}
-  - {menge: 1, einheit: "Dose", name: "gehackte Tomaten", hinweis: "400 g, gute Qualität"}
-  - {menge: 2, name: "Knoblauchzehen", hinweis: "in feinen Scheiben"}
-  - {menge: 0.5, name: "rote Chilischote", hinweis: "½–1, entkernt, fein geschnitten"}
-  - {menge: 1, einheit: "kleines Bund", name: "Basilikum"}
-  - {name: "natives Olivenöl"}
-  - {name: "Parmesan", hinweis: "frisch gerieben"}
-  - {name: "Meersalz und Pfeffer"}
+  - {name: "extra virgin olive oil"}
+  - {menge: 2, name: "cloves of garlic", hinweis: "finely sliced"}
+  - {menge: 0.5, name: "fresh red chilli", hinweis: "½–1, deseeded, finely sliced"}
+  - {menge: 1, einheit: "small bunch", name: "fresh basil", hinweis: "leaves picked"}
+  - {menge: 1, einheit: "x 400g can", name: "good-quality chopped tomatoes"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 250, einheit: "g", name: "fresh lasagne sheets"}
+  - {name: "Parmesan cheese", hinweis: "freshly grated, to serve"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Reichlich Olivenöl in einer großen Pfanne bei mittlerer Hitze erhitzen, Knoblauch und Chili leicht anbraten.
-2. Den Großteil des Basilikums hineingeben (spritzt!), nach ein paar Sekunden die Tomaten. Aufkochen und etwa 5 Minuten köcheln. Für eine glattere Sauce durch ein grobes Sieb streichen. Abschmecken und warm halten.
-3. Lasagneplatten auf leicht bemehlter Fläche in breite Streifen schneiden und in sprudelndem Salzwasser wenige Minuten al dente kochen. Etwas Kochwasser aufheben.
-4. Nudeln unter die Sauce rühren, bei Bedarf mit Kochwasser lockern. Mit Parmesan und restlichem Basilikum servieren.
+1. Heat a few lugs of oil in a large pan over medium heat and fry the garlic and chilli until lightly coloured.
+2. Drop in most of the basil (it will spit), then the tomatoes after a few seconds. Bring to the boil and simmer about 5 minutes. Pass through a coarse sieve for a smoother sauce. Season and keep warm.
+3. Cut the lasagne sheets into strips on a floured surface and cook in boiling salted water for a few minutes until al dente. Keep a little cooking water.
+4. Stir the pasta into the sauce, loosening with cooking water if needed, and serve with Parmesan and the remaining basil.

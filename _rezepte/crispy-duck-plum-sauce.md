@@ -1,39 +1,39 @@
 ---
-title: Knusprige Entenkeulen mit gegrillter Pflaumensauce und Quinoasalat
+title: Crispy duck with fire-roasted plum sauce
 kategorie: Geflügel
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 100
 quelle: "Jamie Magazine (Alice Hart)"
 zutaten:
-  - {menge: 4, name: "Entenkeulen", hinweis: "je ca. 220 g"}
-  - {gruppe: "Marinade (über Nacht)"}
-  - {menge: 2, name: "Sternanis"}
-  - {menge: 1, name: "Zimtstange"}
-  - {menge: 4, einheit: "EL", name: "flüssiger Honig", hinweis: "Vorlage nennt 2 und 4 EL"}
-  - {menge: 4, einheit: "EL", name: "salzarme Sojasauce"}
-  - {menge: 1, einheit: "EL", name: "Sesamöl"}
-  - {gruppe: "Pflaumensauce"}
-  - {menge: 6, name: "reife Pflaumen"}
-  - {menge: 3, einheit: "EL", name: "brauner Zucker", hinweis: "plus etwas nach Geschmack"}
-  - {menge: 1, name: "Sternanis"}
-  - {gruppe: "Quinoa-Macadamia-Salat"}
-  - {menge: 150, einheit: "g", name: "schwarzer Quinoa", hinweis: "oder weißer/roter"}
-  - {menge: 100, einheit: "g", name: "Macadamianüsse"}
-  - {menge: 0.5, einheit: "Bund", name: "Thai-Basilikum"}
-  - {menge: 0.5, einheit: "Bund", name: "Koriander"}
-  - {menge: 4, name: "Frühlingszwiebeln"}
-  - {menge: 1, einheit: "EL", name: "Reisessig"}
-  - {menge: 1, einheit: "EL", name: "flüssiger Honig"}
-  - {menge: 2, einheit: "EL", name: "salzarme Sojasauce"}
-  - {menge: 1, einheit: "EL", name: "Sesamöl"}
+  - {menge: 4, einheit: "x 220g", name: "duck legs"}
+  - {gruppe: "Marinade"}
+  - {menge: 2, name: "star anise"}
+  - {menge: 1, einheit: "stick", name: "cinnamon"}
+  - {menge: 4, einheit: "tbsp", name: "runny honey", hinweis: "the original lists 2 tbsp and 4 tbsp"}
+  - {menge: 4, einheit: "tbsp", name: "low-salt soy sauce"}
+  - {menge: 1, einheit: "tbsp", name: "sesame oil"}
+  - {gruppe: "Fire-roasted plum sauce"}
+  - {menge: 6, name: "ripe, juicy plums"}
+  - {menge: 3, einheit: "tbsp", name: "brown sugar", hinweis: "plus extra to taste"}
+  - {menge: 1, name: "star anise"}
+  - {gruppe: "Black quinoa & macadamia salad"}
+  - {menge: 150, einheit: "g", name: "black quinoa", hinweis: "or white or red"}
+  - {menge: 100, einheit: "g", name: "macadamia nuts"}
+  - {menge: 0.5, einheit: "bunch", name: "fresh Thai basil"}
+  - {menge: 0.5, einheit: "bunch", name: "fresh coriander"}
+  - {menge: 4, name: "spring onions"}
+  - {menge: 1, einheit: "tbsp", name: "rice wine vinegar"}
+  - {menge: 1, einheit: "tbsp", name: "runny honey"}
+  - {menge: 2, einheit: "tbsp", name: "low-salt soy sauce"}
+  - {menge: 1, einheit: "tbsp", name: "sesame oil"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Die Ente mariniert über Nacht. Eignet sich auch zum Grillen beim Camping.
+Marinate the duck the day before. Good for a first night of camping too.
 
-1. Am Vortag die Marinadenzutaten mischen, die Keulen darin wenden, abdecken und kühlen.
-2. Quinoa mit 450 ml Wasser und einer Prise Salz aufkochen und zugedeckt 20 Minuten köcheln, bis er aufgegangen ist, aber noch Biss hat. Abgießen.
-3. Pflaumen halbieren, entsteinen und die Schnittflächen mit 1 EL Zucker bestreuen. In einer heißen Grillpfanne je Seite 2 Minuten grillen, bis sie leicht verkohlt und sehr weich sind. Mit dem restlichen Zucker zerdrücken und den Sternanis dazugeben. Sind sie noch zu fest, mit etwas Wasser weich köcheln.
-4. Keulen aus der Marinade nehmen (Marinade aufheben) und in der Grillpfanne bei mittlerer bis kleiner Hitze etwa 40 Minuten langsam garen, oft wenden und mit Marinade bestreichen, bis die Haut knusprig ist.
-5. Nüsse ohne Fett rösten und grob zerstoßen, Kräuter hacken. Das Weiße und Hellgrüne der Frühlingszwiebeln in Ringe, das Grüne in feine Streifen schneiden.
-6. Den Großteil von Nüssen und Kräutern mit den Zwiebelringen, Essig, Honig, Soja und Sesamöl unter den Quinoa mischen.
-7. Ente mit Salat und Pflaumensauce servieren, mit Zwiebelgrün, restlichen Nüssen und Kräutern bestreuen.
+1. Mix the marinade, coat the duck legs, cover and chill overnight.
+2. Cover the quinoa with 450ml water, add salt, bring to the boil and simmer covered for 20 minutes so it still has some crunch. Drain.
+3. Halve and stone the plums, sprinkle the cut sides with 1 tbsp sugar and char them on a hot griddle for 2 minutes a side. Mash with the rest of the sugar and add the star anise. If they're too firm, simmer with a splash of water.
+4. Cook the duck slowly on a griddle over medium-low heat for about 40 minutes, turning often and brushing with the reserved marinade, until tender and crisp.
+5. Toast and crush the nuts, chop the herbs. Slice the white and pale green spring onion, shred the green tops.
+6. Stir most of the nuts and herbs, the sliced spring onion, vinegar, honey, soy and oil through the quinoa.
+7. Serve the duck with the salad and plum sauce, topped with the spring onion greens and the rest of the nuts and herbs.

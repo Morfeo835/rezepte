@@ -1,26 +1,25 @@
 ---
-title: Pasta Peperonata
+title: Pasta peperonata
 kategorie: Pasta
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 50
-quelle: "Jamie Oliver: Jamie’s Dinners"
+quelle: "Jamie Oliver: Jamie's Dinners"
 zutaten:
-  - {menge: 455, einheit: "g", name: "Rigatoni, Penne oder Spaghetti"}
-  - {menge: 2, name: "rote Paprika", hinweis: "in Streifen"}
-  - {menge: 2, name: "gelbe Paprika", hinweis: "in Streifen"}
-  - {menge: 2, name: "rote Zwiebeln", hinweis: "in feinen Scheiben"}
-  - {menge: 2, name: "Knoblauchzehen", hinweis: "gerieben"}
-  - {menge: 2, einheit: "Handvoll", name: "glatte Petersilie", hinweis: "Stiele separat"}
-  - {menge: 2, einheit: "EL", name: "Rotwein- oder Balsamicoessig"}
-  - {menge: 2, einheit: "Handvoll", name: "Parmesan", hinweis: "gerieben"}
-  - {menge: 2, einheit: "EL", name: "Mascarpone oder Crème fraîche", hinweis: "gehäuft, optional"}
-  - {name: "natives Olivenöl, Meersalz, Pfeffer"}
+  - {menge: 2, name: "red peppers", hinweis: "deseeded and sliced"}
+  - {menge: 2, name: "yellow peppers", hinweis: "deseeded and sliced"}
+  - {name: "extra virgin olive oil"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 2, name: "red onions", hinweis: "finely sliced"}
+  - {menge: 2, name: "garlic cloves", hinweis: "grated"}
+  - {menge: 2, einheit: "handfuls", name: "fresh flat-leaf parsley", hinweis: "leaves chopped, stalks kept"}
+  - {menge: 2, einheit: "tbsp", name: "red wine vinegar or balsamic vinegar"}
+  - {menge: 2, einheit: "handfuls", name: "grated Parmesan cheese"}
+  - {menge: 2, einheit: "heaped tbsp", name: "mascarpone or crème fraîche", hinweis: "optional"}
+  - {menge: 455, einheit: "g", name: "rigatoni, penne or spaghetti"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Paprika mit etwas Öl, Salz und Pfeffer in einer großen Pfanne zugedeckt bei mittlerer Hitze 15 Minuten langsam weich garen.
-2. Zwiebeln dazugeben und weitere 20 Minuten garen. Knoblauch und gehackte Petersilienstiele dazugeben und etwa 3 Minuten mitbraten. Abschmecken.
-3. Mit dem Essig ablöschen, eine Handvoll Parmesan und nach Wunsch Mascarpone einrühren. Hitze auf die kleinste Stufe stellen.
-4. Nudeln in Salzwasser kochen, abgießen und etwas Kochwasser aufheben.
-5. Paprika, Nudeln und gehackte Petersilie in einer vorgewärmten Schüssel mischen, mit Kochwasser und reichlich Olivenöl binden. Mit restlichem Parmesan servieren.
+1. Cook the peppers slowly with a little oil, salt and pepper in a covered pan over medium heat for 15 minutes.
+2. Add the onions and cook 20 minutes more. Add the garlic and chopped parsley stalks for about 3 minutes, then season.
+3. Add the vinegar, toss, then stir in a handful of Parmesan and the mascarpone if using. Turn the heat right down.
+4. Cook the pasta, drain and keep some of the water.
+5. Toss peppers, pasta and parsley leaves in a warm bowl with a little cooking water and a few lugs of olive oil. Serve with the rest of the Parmesan.

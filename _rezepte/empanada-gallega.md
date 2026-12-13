@@ -2,31 +2,31 @@
 title: Empanada Gallega
 kategorie: Backen
 portionen: 1
-portionen_text: Empanada
+portionen_text: empanada
 zeit: 90
 zutaten:
-  - {gruppe: "Teig"}
-  - {menge: 350, einheit: "g", name: "Mehl"}
-  - {menge: 100, einheit: "ml", name: "Olivenöl"}
-  - {menge: 100, einheit: "ml", name: "Wasser"}
-  - {menge: 1, einheit: "TL", name: "Paprikapulver", hinweis: "edelsüß"}
-  - {menge: 1, einheit: "TL", name: "Salz"}
-  - {menge: 1, einheit: "Päckchen", name: "Backpulver", hinweis: "ca. 16 g"}
-  - {gruppe: "Füllung"}
-  - {menge: 1, name: "rote Paprika"}
-  - {menge: 2, name: "grüne Paprika", hinweis: "1–2"}
-  - {menge: 1, name: "mittelgroße Zwiebel"}
-  - {menge: 0.5, einheit: "Dose", name: "passierte Tomaten"}
-  - {menge: 4, name: "Eier", hinweis: "3 hart gekocht, 1 zum Bestreichen"}
-  - {menge: 2, einheit: "kleine Dosen", name: "Thunfisch"}
-  - {name: "Olivenöl, Salz, Pfeffer, etwas Zucker"}
+  - {gruppe: "La masa"}
+  - {menge: 350, einheit: "g", name: "harina"}
+  - {menge: 100, einheit: "ml", name: "aceite de oliva"}
+  - {menge: 100, einheit: "ml", name: "agua"}
+  - {menge: 1, einheit: "cucharadita", name: "pimentón dulce"}
+  - {menge: 1, einheit: "cucharadita", name: "sal"}
+  - {menge: 1, einheit: "sobre", name: "levadura en polvo Royal", hinweis: "16 g"}
+  - {gruppe: "El relleno"}
+  - {menge: 1, name: "pimiento rojo"}
+  - {menge: 2, name: "pimientos verdes", hinweis: "1 o 2"}
+  - {menge: 1, name: "cebolla mediana"}
+  - {menge: 0.5, einheit: "lata", name: "tomate triturado"}
+  - {menge: 4, name: "huevos", hinweis: "3 cocidos y 1 para pintar"}
+  - {menge: 2, einheit: "latas pequeñas", name: "atún"}
+  - {name: "aceite de oliva, sal, pimienta, azúcar"}
 ---
-Originalrezept auf Spanisch, hier übersetzt. Statt des Teigs gehen auch 2 fertige Platten Empanada- oder Blätterteig.
+En vez de la masa casera sirven 2 láminas de masa para empanada o de hojaldre.
 
-1. Für den Teig Öl mit Paprikapulver in einer Pfanne erwärmen (nicht kochen), umrühren und abkühlen lassen.
-2. Mehl, Backpulver und Salz in einer Schüssel mischen, eine Mulde formen, Wasser und Paprikaöl hineingeben und zu einem glatten Teig kneten. Abgedeckt 40 Minuten ruhen lassen.
-3. Inzwischen 3 Eier etwa 15 Minuten hart kochen. Paprika würfeln, Zwiebel in feine Streifen schneiden und in Olivenöl mit Salz und Pfeffer anschwitzen. Tomaten und eine Prise Zucker dazugeben und einkochen, bis die Flüssigkeit verdampft ist.
-4. Geriebene Eier und gut abgetropften Thunfisch unterrühren. Die Füllung soll nicht ölig sein. Etwas abkühlen lassen.
-5. Ofen auf 200 °C vorheizen. Teig halbieren und beide Hälften sehr dünn und gleich groß ausrollen (eine auf Backpapier, eine auf Alufolie).
-6. Füllung auf der unteren Platte verteilen, Rand frei lassen. Zweite Platte darauflegen, Ränder fest andrücken, mit der Gabel einstechen und mit verquirltem Ei bestreichen.
-7. Bei 180–200 °C goldbraun backen (laut Vorlage etwa 15 Minuten, je nach Ofen länger).
+1. Calentar el aceite con el pimentón en una sartén sin que llegue a hervir. Remover y dejar templar.
+2. Mezclar harina, levadura y sal en un bol formando un volcán. Añadir el agua y el aceite de pimentón y amasar hasta tener una masa lisa. Tapar y dejar reposar 40 minutos.
+3. Mientras tanto, cocer los 3 huevos unos 15 minutos. Pochar en aceite el pimiento en cuadraditos y la cebolla en tiras finas con sal y pimienta. Añadir el tomate y una pizca de azúcar y dejar reducir hasta que pierda el agua.
+4. Incorporar el huevo rallado y el atún bien escurrido. El sofrito no debe quedar aceitoso. Dejar enfriar un poco.
+5. Precalentar el horno a 200 °C. Dividir la masa en dos y estirar ambas mitades muy finas y del mismo tamaño (una sobre papel de horno, otra sobre papel de aluminio).
+6. Extender el relleno sobre la base dejando margen, cubrir con la otra lámina, cerrar bien los bordes, pinchar con un tenedor y pintar con huevo batido.
+7. Hornear a 180–200 °C hasta que esté dorada (unos 15 minutos según la receta, a veces algo más).

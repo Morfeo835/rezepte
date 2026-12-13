@@ -1,28 +1,27 @@
 ---
-title: Schwarze-Bohnen-Chili mit Joghurt und Zucchinibändern
+title: Black Bean Chili with Greek Yogurt and Zucchini Ribbons
 kategorie: Vegetarisch
 portionen: 2
-portionen_text: Portionen
+portionen_text: servings
 zeit: 60
 zutaten:
-  - {menge: 180, einheit: "g", name: "schwarze Bohnen", hinweis: "gekocht/aus der Dose, abgespült"}
-  - {menge: 1, einheit: "Dose", name: "gewürfelte Tomaten", hinweis: "ca. 425 g"}
-  - {menge: 1, name: "mittelgroße Zwiebel", hinweis: "klein gewürfelt"}
-  - {menge: 2, name: "Knoblauchzehen", hinweis: "gehackt"}
-  - {menge: 2, einheit: "Stangen", name: "Staudensellerie", hinweis: "in dünnen Scheiben"}
-  - {menge: 1, name: "rote Paprika", hinweis: "klein gewürfelt"}
-  - {name: "eine kleine Handvoll Petersilienstiele"}
-  - {menge: 1, einheit: "EL", name: "Olivenöl"}
-  - {menge: 120, einheit: "g", name: "griechischer Joghurt", hinweis: "fettarm"}
-  - {menge: 0.5, einheit: "TL", name: "Paprikapulver"}
-  - {menge: 2, name: "Frühlingszwiebeln", hinweis: "in feinen Ringen"}
-  - {menge: 1, name: "große Zucchini"}
-  - {name: "Salz und Pfeffer"}
+  - {menge: 1, einheit: "tbsp", name: "olive oil", hinweis: "divided"}
+  - {menge: 1, name: "medium yellow onion", hinweis: "in ¼-inch cubes"}
+  - {menge: 0.25, einheit: "tsp", name: "kosher salt"}
+  - {name: "freshly ground pepper"}
+  - {menge: 2, name: "cloves garlic", hinweis: "minced"}
+  - {menge: 2, einheit: "stalks", name: "celery", hinweis: "thinly sliced"}
+  - {menge: 1, name: "medium red bell pepper", hinweis: "in ¼-inch cubes"}
+  - {name: "small handful parsley stems"}
+  - {menge: 1, einheit: "cup", name: "black beans", hinweis: "rinsed and drained"}
+  - {menge: 1, einheit: "15-oz can", name: "diced tomatoes"}
+  - {menge: 0.5, einheit: "cup", name: "nonfat Greek yogurt"}
+  - {menge: 0.5, einheit: "tsp", name: "paprika"}
+  - {menge: 2, name: "scallions", hinweis: "thinly sliced"}
+  - {menge: 1, name: "large zucchini"}
 ---
-Originalrezept auf Englisch, hier übersetzt und auf Gramm umgerechnet.
-
-1. 2 TL Olivenöl in einem Topf bei mittlerer Hitze erhitzen. Zwiebel mit ¼ TL Salz und Pfeffer etwa 5 Minuten weich dünsten. Knoblauch, Sellerie und Paprika dazugeben und 4 Minuten mitgaren.
-2. Petersilienstiele zu einem Knoten binden und mit Bohnen und Tomaten dazugeben. Aufkochen, zugedeckt bei kleiner Hitze 30 Minuten köcheln, dann offen weitere 15 Minuten. Petersilienstiele entfernen.
-3. Joghurt mit Paprika und einer Prise Salz verrühren.
-4. Zucchini mit dem Sparschäler in dünne Bänder hobeln und im restlichen Öl mit Salz und Pfeffer etwa 2 Minuten bissfest braten.
-5. Chili mit dem Paprika-Joghurt und Frühlingszwiebeln anrichten, die Zucchinibänder dazu servieren.
+1. Heat 2 tsp of the oil in a medium pot over medium heat. Cook the onion with the salt and some pepper for about 5 minutes until soft. Add garlic, celery and bell pepper and cook 4 more minutes.
+2. Tie the parsley stems in a knot and add them with the beans and tomatoes. Bring to a boil, cover and simmer on low for 30 minutes, then uncovered for 15 more. Remove the parsley stems.
+3. Stir the yogurt with the paprika and a pinch of salt.
+4. Peel the zucchini into thin ribbons with a vegetable peeler and sauté in the remaining oil with salt and pepper for about 2 minutes, keeping some bite.
+5. Serve the chili topped with the paprika yogurt and scallions, with the zucchini ribbons on the side.

@@ -1,36 +1,34 @@
 ---
-title: Cannelloni mit Spinat und Ricotta
+title: Spinach and ricotta cannelloni
 kategorie: Pasta
 portionen: 4
-portionen_text: Personen
+portionen_text: servings
 zeit: 60
-quelle: "Jamie Oliver: Jamie’s Dinners"
+quelle: "Jamie Oliver: Jamie's Dinners"
 zutaten:
-  - {menge: 16, name: "Cannelloni-Röhren"}
-  - {menge: 8, einheit: "große Handvoll", name: "Spinat"}
-  - {menge: 400, einheit: "g", name: "Ricotta"}
-  - {menge: 200, einheit: "g", name: "Mozzarella"}
-  - {menge: 2, einheit: "Handvoll", name: "Parmesan", hinweis: "frisch gerieben"}
-  - {menge: 2, einheit: "Stücke", name: "Butter"}
-  - {menge: 2, name: "Knoblauchzehen", hinweis: "in feinen Scheiben"}
-  - {menge: 1, einheit: "große Handvoll", name: "Majoran oder Oregano"}
-  - {menge: 0.25, name: "Muskatnuss", hinweis: "gerieben"}
-  - {gruppe: "Tomatensauce"}
-  - {menge: 2, einheit: "Dosen", name: "Eiertomaten", hinweis: "à 400 g, gehackt"}
-  - {menge: 1, einheit: "Handvoll", name: "Basilikum"}
-  - {menge: 1, einheit: "Prise", name: "Zucker"}
-  - {gruppe: "Weiße Sauce"}
-  - {menge: 500, einheit: "ml", name: "Crème fraîche"}
-  - {menge: 3, name: "Sardellenfilets", hinweis: "fein gehackt"}
-  - {menge: 2, einheit: "Handvoll", name: "Parmesan", hinweis: "frisch gerieben"}
-  - {name: "Olivenöl, Meersalz, Pfeffer"}
+  - {menge: 2, einheit: "knobs", name: "butter"}
+  - {name: "olive oil"}
+  - {menge: 2, name: "cloves of garlic", hinweis: "finely sliced"}
+  - {menge: 1, einheit: "large handful", name: "fresh marjoram or oregano", hinweis: "roughly chopped"}
+  - {menge: 0.25, name: "nutmeg", hinweis: "grated"}
+  - {menge: 8, einheit: "large handfuls", name: "spinach", hinweis: "washed"}
+  - {menge: 1, einheit: "handful", name: "fresh basil", hinweis: "stalks chopped, leaves ripped"}
+  - {menge: 2, einheit: "x 400g tins", name: "plum tomatoes", hinweis: "chopped"}
+  - {name: "sea salt and black pepper"}
+  - {menge: 1, einheit: "pinch", name: "sugar"}
+  - {menge: 400, einheit: "g", name: "crumbly ricotta cheese"}
+  - {menge: 2, einheit: "handfuls", name: "Parmesan", hinweis: "freshly grated"}
+  - {menge: 16, name: "cannelloni tubes"}
+  - {menge: 200, einheit: "g", name: "mozzarella", hinweis: "broken up"}
+  - {gruppe: "For the white sauce"}
+  - {menge: 500, einheit: "ml", name: "crème fraîche"}
+  - {menge: 3, name: "anchovies", hinweis: "finely chopped"}
+  - {menge: 2, einheit: "handfuls", name: "Parmesan", hinweis: "freshly grated"}
 ---
-Originalrezept auf Englisch, hier übersetzt. Statt Béchamel gibt es eine schnelle Crème-fraîche-Sauce.
-
-1. Ofen auf 180 °C vorheizen. Eine ofenfeste Form oder Pfanne bereitstellen, in die die Cannelloni gut nebeneinander passen.
-2. Butter, etwas Öl, eine Knoblauchzehe, Majoran und Muskat stark erhitzen. Spinat portionsweise darin zusammenfallen lassen, nach 5 Minuten in eine Schüssel geben und abkühlen lassen.
-3. Pfanne wieder erhitzen, etwas Öl, zweite Knoblauchzehe, gehackte Basilikumstiele und Tomaten dazugeben. Eine leere Dose mit Wasser füllen und dazugießen. Aufkochen, salzen, pfeffern, zuckern und etwa 10 Minuten köcheln. Vom Herd nehmen und Basilikumblätter dazugeben.
-4. Spinat ausdrücken (Flüssigkeit in der Schüssel lassen), fein hacken und mit der Flüssigkeit, Ricotta und einer Handvoll Parmesan mischen. Mit einem Spritzbeutel (oder Gefrierbeutel mit abgeschnittener Ecke) die Cannelloni prall füllen.
-5. Cannelloni auf die Tomatensauce legen.
-6. Crème fraîche mit Sardellen, 2 Handvoll Parmesan, Salz und Pfeffer verrühren, mit etwas Wasser löffelfähig machen und über die Cannelloni geben.
-7. Mit Öl beträufeln, mit restlichem Parmesan und zerzupftem Mozzarella bestreuen und 20–25 Minuten goldbraun backen.
+1. Heat the oven to 180°C. Find a metal tray or ovenproof dish that holds the cannelloni snugly in one layer.
+2. Over high heat, add the butter, a little oil, one sliced garlic clove, the marjoram and nutmeg. Add the spinach in batches, turning it until it all wilts. After about 5 minutes tip it into a bowl to cool.
+3. Back on the heat: a little oil, the second garlic clove, the basil stalks and the tomatoes, plus one tin of water. Boil, then simmer with salt, pepper and sugar for about 10 minutes to a loose sauce. Off the heat, add the basil leaves.
+4. Squeeze the spinach (keep the liquid in the bowl), chop it finely and mix back with its liquid, the ricotta and a handful of Parmesan. Pipe into the cannelloni with a bag (a sandwich bag with the corner cut off works), filling them right up.
+5. Lay the cannelloni on the tomato sauce.
+6. Mix the crème fraîche, anchovies, 2 handfuls of Parmesan, salt and pepper, loosen with a little water and spoon over the top.
+7. Drizzle with oil, scatter over the rest of the Parmesan and the mozzarella and bake for 20–25 minutes until golden and bubbling.

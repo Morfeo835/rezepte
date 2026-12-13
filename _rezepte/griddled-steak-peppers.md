@@ -1,29 +1,27 @@
 ---
-title: Gegrilltes Steak mit Paprika und Kräuterreis
+title: Griddled steak & peppers
 kategorie: Rind
 portionen: 2
-portionen_text: Personen
+portionen_text: servings
 zeit: 40
 quelle: "Jamie Oliver"
 zutaten:
-  - {menge: 200, einheit: "g", name: "Rinderfilet", hinweis: "am besten 3 cm dick"}
-  - {menge: 150, einheit: "g", name: "Naturreis"}
-  - {menge: 200, einheit: "g", name: "geröstete rote Paprika", hinweis: "aus dem Glas"}
-  - {menge: 0.5, einheit: "Bund", name: "Minze", hinweis: "15 g"}
-  - {menge: 1, einheit: "Bund", name: "glatte Petersilie", hinweis: "30 g"}
-  - {menge: 2, name: "Frühlingszwiebeln"}
-  - {menge: 1, name: "Bio-Zitrone"}
-  - {menge: 0.5, name: "Granatapfel"}
-  - {menge: 25, einheit: "g", name: "Pistazien", hinweis: "geschält, ungesalzen"}
-  - {menge: 10, einheit: "g", name: "Feta"}
-  - {name: "natives Olivenöl, Meersalz, Pfeffer"}
+  - {menge: 150, einheit: "g", name: "brown rice"}
+  - {menge: 0.5, einheit: "bunch", name: "fresh mint", hinweis: "15g"}
+  - {menge: 1, einheit: "bunch", name: "fresh flat-leaf parsley", hinweis: "30g"}
+  - {menge: 2, name: "spring onions"}
+  - {menge: 1, name: "lemon"}
+  - {name: "extra virgin olive oil"}
+  - {menge: 0.5, name: "pomegranate"}
+  - {menge: 25, einheit: "g", name: "shelled unsalted pistachios"}
+  - {menge: 200, einheit: "g", name: "roasted peeled red peppers in brine"}
+  - {menge: 200, einheit: "g", name: "quality fillet steak", hinweis: "preferably 3cm thick"}
+  - {menge: 10, einheit: "g", name: "feta cheese"}
 ---
-Originalrezept auf Englisch, hier übersetzt.
-
-1. Reis nach Packungsanleitung kochen, abgießen und in eine Schüssel geben.
-2. Minze und Petersilie fein hacken, Frühlingszwiebeln in feine Ringe schneiden. Mit Zitronenschale und -saft, 1 EL Öl und Pfeffer unter den Reis rühren.
-3. Granatapfelhälfte mit der Schnittfläche nach unten halten und auf die Rückseite klopfen, sodass die Kerne herausfallen. Die meisten unter den Reis rühren und abschmecken.
-4. Grillpfanne stark erhitzen und dabei die Pistazien darin leicht rösten. Im Mörser zerstoßen und die meisten unter den Reis rühren.
-5. Grillpfanne leicht einölen. Paprika abtropfen lassen, aufklappen und von beiden Seiten grillen.
-6. Steak mit etwas Öl, Salz und Pfeffer einreiben und je Seite 2–3 Minuten grillen (medium-rare), dabei jede Minute wenden.
-7. Steak auf der Paprika kurz ruhen lassen, Reis auf eine Platte geben. Steak aufschneiden, mit der Paprika im Fleischsaft schwenken, auf den Reis legen, Feta darüberbröseln und mit restlichen Granatapfelkernen und Pistazien bestreuen.
+1. Cook the rice according to the packet, drain and put in a bowl.
+2. Finely chop the mint and parsley, finely slice the spring onions and stir into the rice with the lemon zest and juice, 1 tbsp oil and black pepper.
+3. Hold the pomegranate half cut side down and bash the back so the seeds fall out. Stir most into the rice and season.
+4. Heat a griddle pan on high, toasting the pistachios in it as it heats. Crush them and stir most into the rice.
+5. Oil the griddle lightly. Drain and open out the peppers and griddle on both sides.
+6. Rub the steak with a little oil, salt and pepper and griddle 2–3 minutes a side for medium-rare, turning every minute.
+7. Rest the steak on the peppers while you pile the rice on a platter. Toss steak and peppers in the resting juices, slice the steak, add both to the platter, crumble over the feta and scatter the remaining seeds and nuts.
