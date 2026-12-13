@@ -6,14 +6,16 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Rezepte">
+<meta name="theme-color" content="#4F6A5C">
 <meta name="robots" content="noindex">
 <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% if page.layout == 'rezept' %}{% include jsonld.html %}{% endif %}
 </head>
-<body>
+<body class="{% if page.layout == 'rezept' %}seite-rezept{% else %}seite-kasten{% endif %}">
 <header class="kopf">
-  <a class="kopf-titel" href="{{ '/' | relative_url }}">Rezepte</a>
+  {% if page.layout == 'rezept' %}<a class="zurueck" href="{{ '/' | relative_url }}">Alle Rezepte</a>{% else %}<h1 class="kasten-titel">Rezepte</h1>
+  <p class="kasten-zahl">{{ site.rezepte | size }} Karten</p>{% endif %}
 </header>
 <main class="inhalt">
 {{ content }}

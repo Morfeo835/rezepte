@@ -4,8 +4,10 @@
   var knoepfe = document.querySelectorAll('#kategorien .knopf');
   var sektionen = document.querySelectorAll('.kategorie');
   var kat = '';
+  var leer = document.getElementById('leer');
 
   function filtern() {
+    var gesamt = 0;
     var q = suche.value.toLowerCase().replace(/^\s+|\s+$/g, '');
     for (var s = 0; s < sektionen.length; s++) {
       var sek = sektionen[s];
@@ -18,7 +20,9 @@
         if (treffer) { sichtbar++; }
       }
       sek.className = sichtbar ? 'kategorie' : 'kategorie versteckt';
+      gesamt += sichtbar;
     }
+    leer.className = gesamt ? 'leer versteckt' : 'leer';
   }
 
   for (var k = 0; k < knoepfe.length; k++) {

@@ -1,95 +1,331 @@
-/* Bewusst einfach: muss auch in Safari 9 (iPad 2) laufen.
-   Keine CSS-Variablen, kein Grid. */
+/* Rezept-Karteikasten.
+   Muss auch in Safari 9 (iPad 2) laufen: keine CSS-Variablen, kein Grid,
+   Flexbox mit -webkit-Präfix. Schriften sind auf iOS/macOS eingebaut.
+
+   Farben
+   Kasten      #4F6A5C  graugrünes Blech des Karteikastens
+   Kasten dkl. #3F574B
+   Karte       #FFFEFA
+   Linienblau  #BCD2EA
+   Randrot     #C8323C
+   Tinte       #1E2B45
+   Bleistift   #6B7385  (Nebeninfos)
+*/
+
 * { -webkit-box-sizing: border-box; box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+
 body {
   margin: 0;
-  font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: #4F6A5C;
+  color: #1E2B45;
+  font-family: "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 19px;
   line-height: 1.5;
-  color: #2b2620;
-  background: #faf6ef;
 }
-a { color: #a4461f; }
-.kopf {
-  background: #2b2620;
-  padding: 14px 20px;
-}
-.kopf-titel {
-  color: #faf6ef;
-  text-decoration: none;
-  font-size: 22px;
-  font-weight: bold;
-}
-.inhalt { max-width: 980px; margin: 0 auto; padding: 20px; }
-h1 { font-size: 32px; line-height: 1.2; margin: 6px 0 4px; }
-h2 { font-size: 22px; margin: 24px 0 10px; }
-.meta { color: #7a6f63; margin: 0 0 16px; }
 
-/* Knöpfe: mindestens 48 px hoch, gut antippbar */
-.knopf {
+a { color: #1E2B45; }
+button, input { font-family: inherit; }
+
+:focus { outline: 3px solid #F2C94C; outline-offset: 2px; }
+
+.unsichtbar {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.versteckt { display: none !important; }
+
+/* ---------- Kopf auf dem Kasten ---------- */
+
+.kopf {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 22px 24px 6px;
+  color: #FFFEFA;
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  -webkit-box-align: baseline; -webkit-align-items: baseline; align-items: baseline;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+}
+.kasten-titel {
+  margin: 0 16px 0 0;
+  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
+  font-weight: normal;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+.kasten-zahl { margin: 0; color: #CFDCD3; font-size: 16px; }
+
+.zurueck {
   display: inline-block;
-  min-height: 52px;
-  padding: 12px 22px;
-  border: 0;
-  border-radius: 10px;
-  background: #e9dfd0;
-  color: #2b2620;
-  font-size: 20px;
-  font-family: inherit;
+  min-height: 48px;
+  padding: 10px 0;
+  color: #FFFEFA;
+  font-size: 18px;
+  font-weight: 600;
   text-decoration: none;
-  text-align: center;
+  border-bottom: 2px solid #9DB5A7;
+}
+.zurueck:before { content: "‹"; font-size: 26px; line-height: 0; margin-right: 8px; position: relative; top: 2px; }
+
+.inhalt { max-width: 1040px; margin: 0 auto; padding: 12px 24px 48px; }
+
+/* ---------- Die Karte ----------
+   Darunter zwei Kanten weiterer Karten: Es ist ein Stapel. */
+
+.karte, .kategorie {
+  background: #FFFEFA;
+  border-radius: 3px;
+  box-shadow: 0 3px 0 -1px #E4E7E0, 0 6px 0 -2px #C9D2CB;
+}
+
+/* ---------- Startseite ---------- */
+
+.such-streifen { display: block; margin: 8px 0 18px; }
+.suche {
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 3px;
+  background: #FFFEFA;
+  color: #1E2B45;
+  font-size: 21px;
+  -webkit-appearance: none;
+}
+.suche::-webkit-input-placeholder { color: #8A90A0; }
+
+/* Kategorien als Reiter, wie im Karteikasten */
+.reiterleiste {
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  margin: 0 0 22px;
+}
+.reiterleiste .knopf {
+  min-height: 48px;
+  margin: 0 6px 8px 0;
+  padding: 10px 16px 8px;
+  border: 0;
+  border-radius: 8px 8px 2px 2px;
+  background: #3F574B;
+  color: #E4ECE6;
+  font-size: 17px;
   cursor: pointer;
   -webkit-appearance: none;
 }
-.knopf.rund { width: 56px; height: 56px; min-height: 0; padding: 0; border-radius: 28px; font-size: 30px; line-height: 56px; }
-.knopf.bring { background: #3c8a5a; color: #fff; font-weight: bold; margin-top: 12px; }
+.reiterleiste .knopf.aktiv { background: #FFFEFA; color: #1E2B45; font-weight: 600; }
 
+.stapel {
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-box-pack: justify; -webkit-justify-content: space-between; justify-content: space-between;
+  -webkit-box-align: start; -webkit-align-items: flex-start; align-items: flex-start;
+}
+.kategorie {
+  width: 48.8%;
+  margin-bottom: 26px;
+  padding: 18px 0 10px;
+}
+.kategorie h2 {
+  margin: 0;
+  padding: 0 22px 8px;
+  border-bottom: 2px solid #C8323C;
+  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
+  font-weight: normal;
+  font-size: 25px;
+  line-height: 1.2;
+}
+.liste { list-style: none; margin: 0; padding: 0; }
+.liste li { border-bottom: 1px solid #BCD2EA; }
+.liste li:last-child { border-bottom: 0; }
+.liste a {
+  display: block;
+  min-height: 48px;
+  padding: 11px 22px 10px;
+  font-size: 19px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.liste a:active { background: #EEF4FB; }
+
+.leer {
+  margin: 0;
+  padding: 22px;
+  background: #FFFEFA;
+  border-radius: 3px;
+}
+
+/* ---------- Rezeptkarte ---------- */
+
+.reiter {
+  display: inline-block;
+  margin: 6px 0 0 22px;
+  padding: 9px 18px 6px;
+  border-radius: 8px 8px 0 0;
+  background: #FFFEFA;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rezept { padding: 0 0 28px; }
+
+.karte-kopf {
+  padding: 20px 28px 12px;
+  border-bottom: 2px solid #C8323C;
+}
+.karte-kopf h1 {
+  margin: 0;
+  font-family: "American Typewriter", "Courier Prime", "Courier New", serif;
+  font-weight: normal;
+  font-size: 36px;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
+.dauer { margin: 6px 0 0; color: #6B7385; font-size: 17px; }
+
+.spalten {
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+}
+.zutaten {
+  -webkit-box-flex: 1; -webkit-flex: 1 1 360px; flex: 1 1 360px;
+  padding: 18px 0 0;
+  border-right: 1px solid #BCD2EA;
+}
+.zubereitung {
+  -webkit-box-flex: 1.4; -webkit-flex: 1.4 1 420px; flex: 1.4 1 420px;
+  padding: 18px 28px 0;
+}
+
+/* Portionen */
 .portionen {
   display: -webkit-box; display: -webkit-flex; display: flex;
   -webkit-box-align: center; -webkit-align-items: center; align-items: center;
-  margin: 8px 0 10px;
+  padding: 0 28px 14px;
 }
-.portionen-wert { margin: 0 16px; font-size: 22px; font-weight: bold; min-width: 150px; text-align: center; }
-
-.spalten { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; }
-.zutaten { -webkit-flex: 1 1 320px; flex: 1 1 320px; margin-right: 32px; }
-.zubereitung { -webkit-flex: 2 1 420px; flex: 2 1 420px; }
-
-#zutatenliste { list-style: none; margin: 0; padding: 0; }
-.zutat {
-  display: -webkit-box; display: -webkit-flex; display: flex;
-  padding: 9px 4px;
-  border-bottom: 1px solid #e9dfd0;
+.rund {
+  width: 52px; height: 52px;
+  border: 2px solid #1E2B45;
+  border-radius: 26px;
+  background: #FFFEFA;
+  color: #1E2B45;
+  font-size: 28px;
+  line-height: 44px;
+  padding: 0;
   cursor: pointer;
-}
-.zutat .menge { -webkit-flex: 0 0 110px; flex: 0 0 110px; font-weight: bold; padding-right: 10px; }
-.zutat .name { -webkit-flex: 1 1 auto; flex: 1 1 auto; }
-.zutat small { color: #7a6f63; font-size: 16px; }
-.zutat.erledigt { opacity: 0.4; text-decoration: line-through; }
-.gruppe { font-weight: bold; padding: 16px 4px 4px; color: #a4461f; }
-.tipp { color: #7a6f63; font-size: 15px; margin: 8px 0 0; }
-
-.zubereitung ol { padding-left: 26px; }
-.zubereitung li { margin-bottom: 12px; }
-.quelle { color: #7a6f63; font-size: 15px; margin-top: 24px; }
-
-/* Startseite */
-.suche {
-  width: 100%;
-  font-size: 22px;
-  padding: 14px 16px;
-  border: 2px solid #e9dfd0;
-  border-radius: 10px;
-  background: #fff;
-  font-family: inherit;
   -webkit-appearance: none;
 }
-.kategorien { margin: 14px 0 4px; }
-.kategorien .knopf { margin: 0 8px 8px 0; font-size: 17px; min-height: 44px; padding: 10px 16px; }
-.kategorien .knopf.aktiv { background: #2b2620; color: #faf6ef; }
-.kategorie-titel { margin-top: 28px; }
-.liste { list-style: none; padding: 0; margin: 0; }
-.liste li { border-bottom: 1px solid #e9dfd0; }
-.liste a { display: block; padding: 14px 4px; font-size: 21px; text-decoration: none; color: #2b2620; }
-.versteckt { display: none; }
+.rund:active { background: #1E2B45; color: #FFFEFA; }
+.portionen-wert {
+  margin: 0 16px;
+  min-width: 140px;
+  text-align: center;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+/* Zutaten auf liniertem Papier: Menge links vom roten Randstrich */
+.zeilen {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #BCD2EA;
+  background-image: -webkit-linear-gradient(left, transparent 118px, #C8323C 118px, #C8323C 120px, transparent 120px);
+  background-image: linear-gradient(to right, transparent 118px, #C8323C 118px, #C8323C 120px, transparent 120px);
+}
+.zutat {
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  min-height: 48px;
+  border-bottom: 1px solid #BCD2EA;
+  cursor: pointer;
+}
+.zutat .menge {
+  -webkit-box-flex: 0; -webkit-flex: 0 0 120px; flex: 0 0 120px;
+  padding: 11px 12px 10px 20px;
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.zutat .name {
+  -webkit-box-flex: 1; -webkit-flex: 1 1 auto; flex: 1 1 auto;
+  padding: 11px 28px 10px 14px;
+}
+.zutat small { color: #6B7385; font-size: 16px; }
+.zutat.erledigt .menge,
+.zutat.erledigt .name {
+  color: #8A90A0;
+  text-decoration: line-through;
+  -webkit-text-decoration-color: #C8323C;
+  text-decoration-color: #C8323C;
+}
+.gruppe {
+  padding: 16px 28px 6px 134px;
+  border-bottom: 1px solid #BCD2EA;
+  font-size: 16px;
+  font-weight: 600;
+  color: #C8323C;
+}
+
+.tipp { margin: 10px 28px 0; color: #6B7385; font-size: 15px; }
+.tipp:empty { display: none; }
+
+.bring {
+  display: block;
+  margin: 18px 28px 0;
+  min-height: 56px;
+  padding: 15px 20px;
+  border-radius: 3px;
+  background: #1E2B45;
+  color: #FFFEFA;
+  font-size: 19px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.bring:active { background: #33456B; }
+
+/* Zubereitung: Zeilen im Abstand der Kartenlinien */
+.zubereitung p { margin: 0 0 16px; color: #4A5468; font-size: 17px; }
+.zubereitung ol {
+  margin: 0 0 16px;
+  padding: 0 0 0 30px;
+  line-height: 32px;
+  background-image: -webkit-repeating-linear-gradient(top, transparent 0, transparent 31px, #DDE8F4 31px, #DDE8F4 32px);
+  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, #DDE8F4 31px, #DDE8F4 32px);
+}
+.zubereitung li { margin: 0 0 32px; padding-left: 4px; }
+.zubereitung li:last-child { margin-bottom: 0; }
+.zubereitung ol li::marker { color: #C8323C; }
+.zubereitung strong { font-weight: 600; }
+.zubereitung ul { padding-left: 24px; color: #4A5468; font-size: 17px; }
+.quelle { margin-top: 24px !important; color: #6B7385 !important; font-size: 15px !important; }
+
+/* ---------- Schmale Bildschirme ---------- */
+
+@media (max-width: 760px) {
+  body { font-size: 18px; }
+  .kopf { padding: 16px 14px 4px; }
+  .inhalt { padding: 10px 10px 36px; }
+  .kasten-titel { font-size: 34px; }
+  .kategorie { width: 100%; }
+  .karte-kopf { padding: 18px 18px 10px; }
+  .karte-kopf h1 { font-size: 29px; }
+  .zutaten { border-right: 0; }
+  .zubereitung { padding: 22px 18px 0; }
+  .portionen { padding: 0 18px 14px; }
+  .zeilen {
+    background-image: -webkit-linear-gradient(left, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
+    background-image: linear-gradient(to right, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
+  }
+  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 10px; }
+  .zutat .name { padding-right: 18px; }
+  .gruppe { padding-left: 114px; padding-right: 18px; }
+  .tipp, .bring { margin-left: 18px; margin-right: 18px; }
+  .reiter { margin-left: 12px; }
+}
+
+@media print {
+  body { background: #FFFEFA; }
+  .kopf, .reiterleiste, .such-streifen, .bring, .tipp, .portionen button { display: none; }
+  .karte, .kategorie { box-shadow: none; }
+}

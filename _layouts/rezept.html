@@ -1,22 +1,22 @@
 ---
 layout: default
 ---
-<article class="rezept" id="rezept" data-portionen="{{ page.portionen }}">
-  <h1>{{ page.title }}</h1>
-  <p class="meta">
-    {{ page.kategorie }}{% if page.zeit %} · {{ page.zeit }} Min.{% endif %}
-  </p>
-
-  <div class="portionen">
-    <button type="button" class="knopf rund" id="weniger" aria-label="Weniger">−</button>
-    <span class="portionen-wert"><span id="anzahl">{{ page.portionen }}</span> <span id="portion-text">{{ page.portionen_text | default: "Portionen" }}</span></span>
-    <button type="button" class="knopf rund" id="mehr" aria-label="Mehr">+</button>
-  </div>
+{% if page.zeit %}{% assign std = page.zeit | divided_by: 60 %}{% assign min = page.zeit | modulo: 60 %}{% capture dauer %}{% if std > 0 %}{{ std }} Std.{% if min > 0 %} {{ min }} Min.{% endif %}{% else %}{{ min }} Min.{% endif %}{% endcapture %}{% endif %}
+<div class="reiter">{{ page.kategorie }}</div>
+<article class="karte rezept" id="rezept" data-portionen="{{ page.portionen }}">
+  <header class="karte-kopf">
+    <h1>{{ page.title }}</h1>
+    {% if page.zeit %}<p class="dauer">{{ dauer }}</p>{% endif %}
+  </header>
 
   <div class="spalten">
     <section class="zutaten">
-      <h2>Zutaten</h2>
-      <ul id="zutatenliste">
+      <div class="portionen">
+        <button type="button" class="rund" id="weniger" aria-label="Weniger Portionen">−</button>
+        <p class="portionen-wert"><span id="anzahl">{{ page.portionen }}</span> <span id="portion-text">{{ page.portionen_text | default: "Portionen" }}</span></p>
+        <button type="button" class="rund" id="mehr" aria-label="Mehr Portionen">+</button>
+      </div>
+      <ul id="zutatenliste" class="zeilen">
       {% for z in page.zutaten %}{% if z.gruppe %}
         <li class="gruppe">{{ z.gruppe }}</li>{% else %}
         <li class="zutat" data-menge="{{ z.menge }}" data-einheit="{{ z.einheit }}">
@@ -24,13 +24,12 @@ layout: default
           <span class="name">{{ z.name }}{% if z.hinweis %} <small>{{ z.hinweis }}</small>{% endif %}</span>
         </li>{% endif %}{% endfor %}
       </ul>
-      <p class="tipp">Antippen = schon da (wird durchgestrichen).</p>
-      <a class="knopf bring" id="bring" href="#">Zutaten in Bring</a>
+      <p class="tipp">Tippe auf eine Zutat, die schon da ist, um sie abzuhaken.</p>
+      <a class="bring" id="bring" href="#">Zutaten in Bring</a>
       <p class="tipp" id="bring-hinweis"></p>
     </section>
 
     <section class="zubereitung">
-      <h2>Zubereitung</h2>
       {{ content }}
       {% if page.quelle %}<p class="quelle">Quelle: {{ page.quelle }}</p>{% endif %}
     </section>

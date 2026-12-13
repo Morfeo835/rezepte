@@ -1,22 +1,25 @@
 ---
 layout: default
 ---
-<input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" autocomplete="off">
 {% assign gruppen = site.rezepte | group_by: "kategorie" | sort: "name" %}
-<div class="kategorien" id="kategorien">
-  <button type="button" class="knopf aktiv" data-kat="">Alle</button>
-  {% for g in gruppen %}<button type="button" class="knopf" data-kat="{{ g.name }}">{{ g.name }}</button>
-  {% endfor %}
-</div>
+<label class="such-streifen">
+  <span class="unsichtbar">Suchen</span>
+  <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen" autocomplete="off">
+</label>
+<nav class="reiterleiste" id="kategorien" aria-label="Kategorien">
+  <button type="button" class="knopf aktiv" data-kat="">Alle</button>{% for g in gruppen %}
+  <button type="button" class="knopf" data-kat="{{ g.name }}">{{ g.name }}</button>{% endfor %}
+</nav>
+<div class="stapel">
 {% for g in gruppen %}
 <section class="kategorie" data-kat="{{ g.name }}">
-  <h2 class="kategorie-titel">{{ g.name }}</h2>
+  <h2>{{ g.name }}</h2>
   <ul class="liste">
-  {% assign sortiert = g.items | sort: "title" %}
-  {% for r in sortiert %}
-    <li data-suche="{{ r.title | downcase }} {% for z in r.zutaten %}{{ z.name | downcase }} {% endfor %}"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></li>
-  {% endfor %}
+  {% assign sortiert = g.items | sort: "title" %}{% for r in sortiert %}
+    <li data-suche="{{ r.title | downcase }} {% for z in r.zutaten %}{{ z.name | downcase }} {% endfor %}"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></li>{% endfor %}
   </ul>
 </section>
 {% endfor %}
+</div>
+<p class="leer versteckt" id="leer">Keine Karte passt. Versuch eine andere Zutat oder tippe auf „Alle“.</p>
 <script src="{{ '/assets/liste.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
