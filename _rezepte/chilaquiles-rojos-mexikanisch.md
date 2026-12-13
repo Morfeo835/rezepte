@@ -14,7 +14,7 @@ zutaten:
   - {menge: 0.25, name: "cebolla"}
   - {menge: 3, name: "dientes de ajo"}
   - {name: "un manojito de epazote"}
-  - {menge: 1, einheit: "cucharadita", name: "caldo de pollo en polvo"}
+  - {menge: 1, einheit: "cdta.", name: "caldo de pollo en polvo"}
   - {name: "sal y pimienta al gusto"}
   - {gruppe: "Para servir"}
   - {name: "cebolla rebanada, queso fresco, crema"}

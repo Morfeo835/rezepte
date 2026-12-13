@@ -12,7 +12,7 @@ zutaten:
   - {menge: 1, einheit: "vaina", name: "vainilla"}
   - {gruppe: "Para el caramelo"}
   - {menge: 150, einheit: "g", name: "azúcar"}
-  - {menge: 1, einheit: "cucharadita", name: "agua"}
+  - {menge: 1, einheit: "cdta.", name: "agua"}
 ---
 Refrigerar al menos 4 horas antes de servir.
 

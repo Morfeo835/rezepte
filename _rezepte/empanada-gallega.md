@@ -9,8 +9,8 @@ zutaten:
   - {menge: 350, einheit: "g", name: "harina"}
   - {menge: 100, einheit: "ml", name: "aceite de oliva"}
   - {menge: 100, einheit: "ml", name: "agua"}
-  - {menge: 1, einheit: "cucharadita", name: "pimentón dulce"}
-  - {menge: 1, einheit: "cucharadita", name: "sal"}
+  - {menge: 1, einheit: "cdta.", name: "pimentón dulce"}
+  - {menge: 1, einheit: "cdta.", name: "sal"}
   - {menge: 1, einheit: "sobre", name: "levadura en polvo Royal", hinweis: "16 g"}
   - {gruppe: "El relleno"}
   - {menge: 1, name: "pimiento rojo"}

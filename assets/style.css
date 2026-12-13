@@ -245,7 +245,7 @@ button, input { font-family: inherit; }
   text-align: right;
   font-weight: 600;
   line-height: 1.3;
-  -webkit-hyphens: auto; hyphens: auto;
+
 }
 .zutat .name {
   -webkit-box-flex: 1; -webkit-flex: 1 1 auto; flex: 1 1 auto;
@@ -309,6 +309,14 @@ button, input { font-family: inherit; }
   .inhalt { padding: 10px 10px 36px; }
   .kasten-titel { font-size: 34px; }
   .kategorie { width: 100%; }
+  .reiterleiste {
+    -webkit-flex-wrap: nowrap; flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -10px 18px;
+    padding: 0 10px;
+  }
+  .reiterleiste .knopf { -webkit-flex: 0 0 auto; flex: 0 0 auto; margin-bottom: 0; white-space: nowrap; }
   .karte-kopf { padding: 18px 18px 10px; }
   .karte-kopf h1 { font-size: 29px; }
   .zutaten { border-right: 0; }
@@ -318,7 +326,7 @@ button, input { font-family: inherit; }
     background-image: -webkit-linear-gradient(left, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
     background-image: linear-gradient(to right, transparent 98px, #C8323C 98px, #C8323C 100px, transparent 100px);
   }
-  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 6px; font-size: 17px; }
+  .zutat .menge { -webkit-flex: 0 0 100px; flex: 0 0 100px; padding-left: 6px; font-size: 16px; }
   .zutat .name { padding-right: 18px; }
   .gruppe { padding-left: 114px; padding-right: 18px; }
   .tipp, .bring { margin-left: 18px; margin-right: 18px; }

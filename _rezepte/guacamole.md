@@ -9,15 +9,15 @@ zutaten:
   - {menge: 1, einheit: "taza", name: "pulpa de aguacate triturada", hinweis: "unos 450 g"}
   - {menge: 0.5, einheit: "taza", name: "hojas de cilantro picaditas"}
   - {menge: 0.5, einheit: "taza", name: "cebolla picadita muy fina"}
-  - {menge: 2, einheit: "cucharadas", name: "aceite"}
-  - {menge: 0.5, einheit: "cucharadita", name: "sal"}
-  - {menge: 0.5, einheit: "cucharada", name: "vinagre o jugo de 1 limón"}
-  - {menge: 1, einheit: "cucharada", name: "ají jalapeño picadito", hinweis: "sin venas ni semillas, opcional"}
+  - {menge: 2, einheit: "cdas.", name: "aceite"}
+  - {menge: 0.5, einheit: "cdta.", name: "sal"}
+  - {menge: 0.5, einheit: "cda.", name: "vinagre o jugo de 1 limón"}
+  - {menge: 1, einheit: "cda.", name: "ají jalapeño picadito", hinweis: "sin venas ni semillas, opcional"}
   - {gruppe: "Versión 2"}
   - {menge: 2, name: "aguacates", hinweis: "maduros pero firmes"}
-  - {menge: 2, einheit: "cucharadas", name: "jugo de limón"}
+  - {menge: 2, einheit: "cdas.", name: "jugo de limón"}
   - {menge: 0.5, einheit: "taza", name: "cilantro"}
-  - {menge: 3, einheit: "cucharadas", name: "cebolla"}
+  - {menge: 3, einheit: "cdas.", name: "cebolla"}
   - {menge: 1, name: "chile serrano", hinweis: "al gusto"}
   - {menge: 0.25, einheit: "taza", name: "aceite de oliva extra virgen"}
   - {name: "sal y pimienta al gusto"}

@@ -8,7 +8,7 @@ zutaten:
   - {name: "restos de la carne de cocido", hinweis: "pollo, morcillo de ternera…"}
   - {menge: 1, name: "huevo cocido"}
   - {menge: 1, name: "cebolla"}
-  - {menge: 4, einheit: "cucharadas", name: "harina"}
+  - {menge: 4, einheit: "cdas.", name: "harina"}
   - {menge: 750, einheit: "ml", name: "leche", hinweis: "cantidad orientativa"}
   - {menge: 1, einheit: "pizca", name: "nuez moscada"}
   - {menge: 1, einheit: "pizca", name: "sal"}

@@ -9,7 +9,7 @@ zutaten:
   - {menge: 150, einheit: "g", name: "harina de garbanzo"}
   - {menge: 200, einheit: "g", name: "camarones frescos"}
   - {menge: 1, name: "cebolla"}
-  - {menge: 3, einheit: "cucharadas", name: "perejil"}
+  - {menge: 3, einheit: "cdas.", name: "perejil"}
   - {menge: 2, einheit: "vasos", name: "agua"}
   - {name: "aceite de oliva abundante"}
 ---
