@@ -6,24 +6,39 @@ const sektionen = [...document.querySelectorAll('.kategorie')];
 const leer = document.getElementById('leer');
 let kategorie = '';
 
-// Sucht auch nach gleichbedeutenden Wörtern in den anderen Sprachen
+// Sucht auch nach gleichbedeutenden Wörtern in den anderen Sprachen.
+// Eine Gruppe greift, wenn die Eingabe ein Wort der Gruppe ist (auch mit
+// Endung wie „kartoffeln“) oder ab 5 Buchstaben der Anfang eines Wortes.
 function suchbegriffe(q) {
   const begriffe = new Set([q]);
-  if (q.length < 3) return [...begriffe];
   for (const gruppe of WORTGRUPPEN) {
-    const passt = gruppe.some((w) => w === q || w.startsWith(q) || (w.length >= 4 && q.startsWith(w)));
+    const passt = gruppe.some((w) =>
+      w === q ||
+      (w.length >= 3 && q.startsWith(w) && q.length - w.length <= 3) ||
+      (q.length >= 5 && w.startsWith(q)));
     if (passt) for (const w of gruppe) begriffe.add(w);
   }
   return [...begriffe];
 }
 
-// Kurze Übersetzungen (z. B. "sal", "pan", "ei") nur als ganzes Wort,
-// sonst würde "sal" auch "Salat" finden. Längere Wörter auch mitten im Wort,
-// damit "kartoffel" die "Süßkartoffel" findet.
-const BUCHSTABE = 'a-zäöüßñéèêáíóúå';
-function passtBegriff(text, begriff, eingabe) {
-  if (begriff === eingabe || begriff.length > 3) return text.includes(begriff);
-  return new RegExp(`(^|[^${BUCHSTABE}])${begriff}(s|es)?([^${BUCHSTABE}]|$)`).test(text);
+// Wo ein Begriff im Text stehen darf:
+// - ab 6 Buchstaben überall ("kartoffel" in "Süßkartoffel")
+// - 4–5 Buchstaben am Wortanfang oder Wortende ("reis" in "Risottoreis",
+//   aber "lamm" nicht in "Flammkuchen")
+// - bis 3 Buchstaben nur als ganzes Wort ("sal" nicht in "Salat")
+const B = 'a-zäöüßñéèêáíóúå';
+const ENDUNG = '(?:e|en|n|s|es|er|ern)?';
+const muster = new Map();
+function regel(begriff) {
+  if (!muster.has(begriff)) {
+    const w = begriff.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    muster.set(begriff, begriff.length >= 6
+      ? new RegExp(w)
+      : begriff.length >= 4
+        ? new RegExp(`(^|[^${B}])${w}|${w}${ENDUNG}([^${B}]|$)`)
+        : new RegExp(`(^|[^${B}])${w}${ENDUNG}([^${B}]|$)`));
+  }
+  return muster.get(begriff);
 }
 
 function filtern() {
@@ -34,7 +49,7 @@ function filtern() {
     const passt = !kategorie || sek.dataset.kat === kategorie;
     let sichtbar = 0;
     for (const li of sek.querySelectorAll('li')) {
-      const treffer = passt && (!q || begriffe.some((b) => passtBegriff(li.dataset.suche, b, q)));
+      const treffer = passt && (!q || begriffe.some((b) => regel(b).test(li.dataset.suche)));
       li.hidden = !treffer;
       if (treffer) sichtbar++;
     }
