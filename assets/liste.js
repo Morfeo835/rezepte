@@ -7,13 +7,14 @@ const leer = document.getElementById('leer');
 let kategorie = '';
 
 // Schreibweise vereinheitlichen: Akzente und Umlaute weg ("Crème" = "creme",
-// "Käse" = "kase"), ß = ss, Bindestriche und Satzzeichen wie Leerzeichen.
+// "Käse" = "kase" = "kaese"), ß = ss, Bindestriche und Satzzeichen wie Leerzeichen.
 function normal(text) {
   return text
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/ß/g, 'ss')
+    .replace(/([aou])e/g, '$1') // "kaese" = "käse", auf beiden Seiten gleich
     .replace(/[^a-z0-9½¼¾]+/g, ' ')
     .trim();
 }
@@ -32,12 +33,13 @@ const eintraege = sektionen.map((sek) => ({
 // Sucht auch nach gleichbedeutenden Wörtern in den anderen Sprachen.
 // Eine Gruppe greift, wenn die Eingabe ein Wort der Gruppe ist (auch mit
 // Endung wie „kartoffeln“) oder ab 5 Buchstaben der Anfang eines Wortes.
+const ENDUNGEN = ['e', 'en', 'n', 's', 'es', 'er', 'ern', 'chen'];
 function suchbegriffe(q) {
   const begriffe = new Set([q]);
   for (const gruppe of GRUPPEN) {
     const passt = gruppe.some((w) =>
       w === q ||
-      (w.length >= 3 && q.startsWith(w) && q.length - w.length <= 3) ||
+      (w.length >= 3 && q.startsWith(w) && ENDUNGEN.includes(q.slice(w.length))) ||
       (q.length >= 5 && w.startsWith(q)) ||
       tippfehler(q, w));
     if (passt) for (const w of gruppe) begriffe.add(w);
