@@ -33,6 +33,7 @@ export const WORTGRUPPEN = [
   ['ingwer', 'ginger', 'jengibre'],
   // Obst
   ['apfel', 'apple', 'manzana'],
+  ['birne', 'pear', 'pera'],
   ['banane', 'banana', 'plátano'],
   ['zitrone', 'lemon', 'limón'],
   ['limette', 'lime', 'lima'],
@@ -69,8 +70,10 @@ export const WORTGRUPPEN = [
   // Fleisch und Fisch
   ['hähnchen', 'huhn', 'hühner', 'geflügel', 'chicken', 'pollo', 'kyckling'],
   ['ente', 'duck', 'canard', 'pato'],
+  ['gans', 'gänse', 'goose', 'ganso'],
   ['pute', 'truthahn', 'turkey', 'pavo'],
   ['rind', 'beef', 'boeuf', 'ternera', 'res', 'steak'],
+  ['kalb', 'veal'],
   ['schwein', 'pork', 'cerdo'],
   ['lamm', 'lamb', 'cordero'],
   ['speck', 'bacon', 'pancetta', 'tocino', 'beicon'],
