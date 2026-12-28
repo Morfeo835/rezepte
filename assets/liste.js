@@ -28,7 +28,12 @@ const eintraege = sektionen.map((sek) => ({
   sek,
   items: [...sek.querySelectorAll('li')].map((li) => {
     const text = normal(li.dataset.suche);
-    return { li, text, woerter: [...new Set(text.split(' '))] };
+    return {
+      li,
+      text,
+      woerter: [...new Set(text.split(' '))],
+      titel: normal(li.textContent).split(' '),
+    };
   }),
 }));
 
@@ -104,18 +109,31 @@ function tippfehler(q, wort) {
   return false;
 }
 
+// Während des Tippens zählen auch Wortanfänge ("Bœ" findet "Bœuf"), im Titel
+// immer, bei den Zutaten nur, wenn sonst nichts passt ("sal" soll nicht jeden
+// Salat finden). Mehrere Wörter dürfen in beliebiger Reihenfolge stehen.
+function beginntMit(woerter, q) {
+  return q.split(' ').every((teil) => woerter.some((w) => w.startsWith(teil)));
+}
+
 function filtern() {
   const q = normal(suche.value);
   const begriffe = q ? suchbegriffe(q) : [];
+  let passtZurSuche = ({ text, woerter, titel }) => !q ||
+    begriffe.some((b) => regel(b).test(text)) ||
+    (!q.includes(' ') && woerter.some((w) => tippfehler(q, w))) ||
+    beginntMit(titel, q);
+  if (!eintraege.some(({ items }) => items.some(passtZurSuche))) {
+    passtZurSuche = ({ woerter }) => beginntMit(woerter, q);
+  }
+
   let gesamt = 0;
   for (const { sek, items } of eintraege) {
     const passt = !kategorie || sek.dataset.kat === kategorie;
     let sichtbar = 0;
-    for (const { li, text, woerter } of items) {
-      const treffer = passt && (!q ||
-        begriffe.some((b) => regel(b).test(text)) ||
-        (!q.includes(' ') && woerter.some((w) => tippfehler(q, w))));
-      li.hidden = !treffer;
+    for (const item of items) {
+      const treffer = passt && passtZurSuche(item);
+      item.li.hidden = !treffer;
       if (treffer) sichtbar++;
     }
     sek.hidden = sichtbar === 0;
