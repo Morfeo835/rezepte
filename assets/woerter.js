@@ -114,5 +114,7 @@ export const WORTGRUPPEN = [
   ['kuchen', 'torte', 'cake', 'tarta', 'kaka'],
   ['pfannkuchen', 'pancake', 'crêpe', 'blintz'],
   ['auflauf', 'gratin', 'bake'],
+  ['kässpatzen', 'käsespätzle'],
+  ['eggnog', 'eierpunsch'],
   ['salatdressing', 'dressing', 'vinaigrette', 'aliño'],
 ];

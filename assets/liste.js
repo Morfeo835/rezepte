@@ -14,6 +14,8 @@ function normal(text) {
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/ß/g, 'ss')
+    .replace(/œ/g, 'oe') // "Bœuf" = "Boeuf"
+    .replace(/æ/g, 'ae')
     .replace(/([aou])e/g, '$1') // "kaese" = "käse", auf beiden Seiten gleich
     .replace(/[^a-z0-9½¼¾]+/g, ' ')
     .trim();
