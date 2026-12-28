@@ -1,7 +1,7 @@
 ---
 title: Bœuf bourguignon ohne Fond
 kategorie: Rind
-portionen: 6
+portionen: 10
 portionen_text: Personen
 zeit: 330
 zutaten:
