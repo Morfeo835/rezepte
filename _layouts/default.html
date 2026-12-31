@@ -14,8 +14,9 @@
 </head>
 <body class="{% if page.layout == 'rezept' %}seite-rezept{% else %}seite-kasten{% endif %}">
 <header class="kopf">
-  {% if page.layout == 'rezept' %}<a class="zurueck" href="{{ '/' | relative_url }}">Alle Rezepte</a>{% else %}<h1 class="kasten-titel">Rezepte</h1>
-  <p class="kasten-zahl">{{ site.rezepte | size }} Karten</p>{% endif %}
+  {% if page.layout == 'rezept' or page.zurueck %}<a class="zurueck" href="{{ '/' | relative_url }}">Alle Rezepte</a>{% else %}<h1 class="kasten-titel">Rezepte</h1>
+  <p class="kasten-zahl">{{ site.rezepte | size }} Karten</p>
+  <a class="zum-plan" href="{{ '/wochenplan/' | relative_url }}">Wochenplan</a>{% endif %}
 </header>
 <main class="inhalt">
 {{ content }}
