@@ -59,6 +59,13 @@ button, input { font: inherit; color: inherit; }
 }
 .kasten-zahl { margin: 0; color: var(--kasten-hell); font-size: 16px; }
 
+.zum-plan {
+  margin-left: auto;
+  padding: 10px 0;
+  color: var(--karte);
+  font-weight: 600;
+}
+
 .zurueck {
   display: inline-flex;
   align-items: center;

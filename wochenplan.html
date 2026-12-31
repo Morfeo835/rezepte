@@ -1,0 +1,60 @@
+---
+layout: default
+title: Wochenplan
+permalink: /wochenplan/
+zurueck: true
+---
+<link rel="stylesheet" href="{{ '/assets/wochenplan.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<div class="wp-kopf">
+  <h1>Wochenplan</h1>
+  <nav class="wp-woche" aria-label="Woche wählen">
+    <button type="button" class="wp-pfeil" id="wp-zurueck" aria-label="Vorige Woche">‹</button>
+    <p id="wp-zeitraum" aria-live="polite"></p>
+    <button type="button" class="wp-pfeil" id="wp-vor" aria-label="Nächste Woche">›</button>
+    <button type="button" class="wp-heute" id="wp-heute" hidden>Diese Woche</button>
+  </nav>
+</div>
+<p class="wp-meldung" id="wp-meldung" role="status" hidden></p>
+
+<form class="karte wp-zugang" id="wp-zugang" hidden>
+  <h2>Zugangscode</h2>
+  <p>Der Plan ist nur für euch beide. Füge den Code oder den geteilten Link ein. Dieses Gerät merkt ihn sich.</p>
+  <label class="unsichtbar" for="wp-code">Zugangscode oder Link</label>
+  <input id="wp-code" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Code oder Link">
+  <button type="submit" class="wp-haupt">Plan öffnen</button>
+</form>
+
+<div class="wp-tage" id="wp-tage" hidden></div>
+
+<section class="wp-extras" id="wp-extras" hidden>
+  <button type="button" class="wp-neben" id="wp-teilen">Zugang teilen</button>
+  <details class="wp-widget">
+    <summary>Widget auf dem iPhone einrichten</summary>
+    <ol>
+      <li>Lade die kostenlose App <a href="https://apps.apple.com/de/app/scriptable/id1405459188">Scriptable</a>.</li>
+      <li><button type="button" class="wp-haupt" id="wp-kopieren" disabled>Widget-Code kopieren</button></li>
+      <li>Tippe in Scriptable oben rechts auf „+“, füge den Code ein, nenne das Skript „Wochenplan“ und tippe auf „Done“.</li>
+      <li>Halte den Home-Bildschirm gedrückt, tippe auf „Bearbeiten“, dann „Widget hinzufügen“, und wähle Scriptable in der gewünschten Größe.</li>
+      <li>Halte das neue Widget gedrückt, tippe auf „Widget bearbeiten“ und wähle bei „Script“ den Wochenplan.</li>
+    </ol>
+    <p>Klein zeigt heute, mittel heute und morgen, groß die nächsten sieben Tage. Tippen öffnet den Plan. iOS aktualisiert das Widget von selbst, meist ein- bis zweimal pro Stunde.</p>
+  </details>
+</section>
+
+<dialog class="wp-auswahl" id="wp-auswahl" aria-labelledby="wp-auswahl-titel">
+  <header class="km-kopf">
+    <p class="km-titel" id="wp-auswahl-titel"></p>
+    <button type="button" class="km-beenden" id="wp-schliessen">Abbrechen</button>
+  </header>
+  <div class="wp-eingabe">
+    <label class="unsichtbar" for="wp-suche">Rezept suchen oder eigene Mahlzeit eintippen</label>
+    <input class="suche" id="wp-suche" type="search" maxlength="120" placeholder="Rezept oder eigene Mahlzeit" autocomplete="off" enterkeyhint="done">
+    <button type="button" class="wp-haupt" id="wp-eigene" hidden></button>
+    <button type="button" class="wp-neben" id="wp-leeren" hidden>Eintrag entfernen</button>
+  </div>
+  <ul class="liste wp-treffer" id="wp-treffer"></ul>
+</dialog>
+
+<script type="application/json" id="wp-rezepte">[{% assign sortiert = site.rezepte | sort: "title" %}{% for r in sortiert %}{% capture s %}{{ r.title }}{% for z in r.zutaten %} {{ z.name }}{% endfor %}{% endcapture %}
+{"titel":{{ r.title | jsonify }},"kategorie":{{ r.kategorie | jsonify }},"rezept":{{ r.slug | jsonify }},"suche":{{ s | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+<script type="module" src="{{ '/assets/wochenplan.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-basis="{{ '/' | absolute_url }}" id="wp-skript"></script>
