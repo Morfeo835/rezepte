@@ -39,55 +39,104 @@ function tagPlus(n) {
 }
 const gericht = (plan, tag, mahlzeit) => plan[tag.schluessel]?.[mahlzeit]?.titel;
 
+const MAHLZEITEN = [['mittag', 'Mittag'], ['abend', 'Abend']];
+const RAND = 13;
+
+// Kantenlänge des kleinen Widgets, je nach iPhone. Daraus folgen alle Maße.
+function kante() {
+  const s = Device.screenSize();
+  const breite = Math.min(s.width, s.height);
+  const hoehe = Math.max(s.width, s.height);
+  if (breite >= 700) return 155; // iPad
+  if (breite <= 320) return 141;
+  if (breite <= 375) return hoehe <= 667 ? 148 : 155;
+  return breite < 414 ? 158 : 169;
+}
+const KANTE = kante();
+const INNEN = KANTE - 2 * RAND;
+
 function text(ziel, inhalt, schrift, f, zeilen = 1) {
   const t = ziel.addText(inhalt);
   t.font = schrift;
   t.textColor = f;
   t.lineLimit = zeilen;
+  t.minimumScaleFactor = 0.7;
   return t;
 }
 
-// Ein Tag mit beiden Mahlzeiten untereinander (klein und mittel)
-function tagesblock(ziel, plan, tag) {
-  text(ziel, tag.name, Font.boldSystemFont(15), ROT);
-  for (const [mahlzeit, name] of [['mittag', 'Mittag'], ['abend', 'Abend']]) {
-    ziel.addSpacer(6);
-    const titel = gericht(plan, tag, mahlzeit);
-    text(ziel, name, Font.systemFont(12), LEISE);
-    text(ziel, titel ?? 'offen', titel ? Font.semiboldSystemFont(14) : Font.systemFont(14), titel ? TINTE : LEISE, 2);
+// Zeilenzahl bei einer Schriftgröße, geschätzt
+function zeilenzahl(inhalt, groesse, breite) {
+  const proZeile = Math.floor(breite / (groesse * 0.56));
+  let zeilen = 1;
+  let belegt = 0;
+  for (const wort of inhalt.split(/\s+|(?<=-)/)) {
+    if (belegt && belegt + 1 + wort.length > proZeile) {
+      zeilen++;
+      belegt = wort.length;
+    } else {
+      belegt += (belegt ? 1 : 0) + wort.length;
+    }
   }
-  ziel.addSpacer();
+  return zeilen;
 }
 
-// Sieben Tage, je eine Zeile pro Tag (groß)
+// Größte gemeinsame Schrift für beide Namen. Unter 16 Punkt geht es nur, wenn
+// ein einzelnes Wort sonst nicht in die Zeile passt, lieber wird gekürzt.
+function passend(namen, breite, hoehe) {
+  const laengstes = Math.max(...namen.flatMap((n) => n.split(/\s+|(?<=-)/)).map((w) => w.length));
+  const g = Math.min(26, Math.max(14, Math.floor(breite / (laengstes * 0.56))));
+  for (let i = g; i >= Math.min(g, 16); i--) {
+    const zeilen = namen.map((n) => zeilenzahl(n, i, breite));
+    if ((zeilen[0] + zeilen[1]) * i * 1.2 <= hoehe) return { g: i, zeilen };
+  }
+  const klein = Math.min(g, 16);
+  const gesamt = Math.floor(hoehe / (klein * 1.2));
+  const [x, y] = namen.map((n) => zeilenzahl(n, klein, breite));
+  const erste = Math.min(x, Math.max(Math.floor(gesamt / 2), gesamt - y));
+  return { g: klein, zeilen: [erste, gesamt - erste] };
+}
+
+// Ein Tag: zwei Mahlzeiten, gleichmäßig über die Höhe verteilt (klein und mittel)
+function tagesblock(ziel, plan, tag, breite) {
+  const titel = MAHLZEITEN.map(([mahlzeit]) => gericht(plan, tag, mahlzeit));
+  const { g, zeilen } = passend(titel.map((t) => t ?? 'offen'), breite, INNEN - 2 * 18 - 4);
+  ziel.addSpacer();
+  MAHLZEITEN.forEach(([, name], i) => {
+    text(ziel, tag.name + ' ' + name, Font.boldSystemFont(15), ROT);
+    text(ziel, titel[i] ?? 'offen', titel[i] ? Font.semiboldSystemFont(g) : Font.systemFont(g), titel[i] ? TINTE : LEISE, zeilen[i]);
+    ziel.addSpacer();
+  });
+}
+
+// Sieben Tage, je zwei Zeilen pro Tag (groß)
 function woche(w, plan) {
-  text(w, 'Wochenplan', Font.boldSystemFont(16), ROT);
+  const f = Math.min(KANTE / 158, 1.05);
+  const hoch = Math.floor(21 * f);
   for (let i = 0; i < 7; i++) {
     const tag = tagPlus(i);
-    w.addSpacer(i ? 5 : 8);
+    if (i) w.addSpacer();
     const zeile = w.addStack();
     zeile.topAlignContent();
     const links = zeile.addStack();
-    links.size = new Size(42, 36);
+    links.size = new Size(44, 2 * hoch);
     links.layoutVertically();
-    text(links, tag.kurz, Font.boldSystemFont(14), i ? TINTE : ROT);
-    text(links, tag.d.getDate() + '.' + (tag.d.getMonth() + 1) + '.', Font.systemFont(12), LEISE);
+    text(links, tag.kurz, Font.boldSystemFont(17 * f), i ? TINTE : ROT);
+    text(links, tag.d.getDate() + '.' + (tag.d.getMonth() + 1) + '.', Font.systemFont(13 * f), LEISE);
     links.addSpacer();
     const rechts = zeile.addStack();
     rechts.layoutVertically();
-    for (const [mahlzeit, name] of [['mittag', 'Mittag'], ['abend', 'Abend']]) {
+    for (const [mahlzeit, name] of MAHLZEITEN) {
       const titel = gericht(plan, tag, mahlzeit);
       const reihe = rechts.addStack();
       reihe.centerAlignContent();
       const spalte = reihe.addStack();
-      spalte.size = new Size(48, 18);
-      text(spalte, name, Font.systemFont(12), LEISE);
+      spalte.size = new Size(52, hoch);
+      text(spalte, name, Font.systemFont(14 * f), LEISE);
       spalte.addSpacer();
-      text(reihe, titel ?? 'offen', titel ? Font.mediumSystemFont(14) : Font.systemFont(14), titel ? TINTE : LEISE);
+      text(reihe, titel ?? 'offen', titel ? Font.semiboldSystemFont(17 * f) : Font.systemFont(17 * f), titel ? TINTE : LEISE);
       reihe.addSpacer();
     }
   }
-  w.addSpacer();
 }
 
 function bauen(plan, groesse) {
@@ -95,35 +144,36 @@ function bauen(plan, groesse) {
   w.url = SEITE;
   w.refreshAfterDate = new Date(Date.now() + 20 * 60 * 1000);
   if (groesse === 'accessoryRectangular') { // Sperrbildschirm
-    const tag = tagPlus(0);
-    for (const [mahlzeit, name] of [['mittag', 'Mittag'], ['abend', 'Abend']]) {
-      const t = w.addText(name + ': ' + ((plan && gericht(plan, tag, mahlzeit)) || 'offen'));
-      t.font = Font.mediumSystemFont(13);
+    for (const [mahlzeit, name] of MAHLZEITEN) {
+      const t = w.addText(name + ': ' + ((plan && gericht(plan, tagPlus(0), mahlzeit)) || 'offen'));
+      t.font = Font.semiboldSystemFont(14);
       t.lineLimit = 2;
+      t.minimumScaleFactor = 0.75;
     }
     return w;
   }
   w.backgroundColor = GRUND;
-  w.setPadding(14, 14, 12, 14);
+  w.setPadding(RAND, RAND + 1, RAND, RAND + 1);
   if (!plan) {
-    text(w, 'Wochenplan', Font.boldSystemFont(15), ROT);
+    text(w, 'Wochenplan', Font.boldSystemFont(17), ROT);
     w.addSpacer(6);
-    text(w, 'Gerade nicht erreichbar. Tippe, um den Plan zu öffnen.', Font.systemFont(13), TINTE, 4);
+    text(w, 'Gerade nicht erreichbar. Tippe, um den Plan zu öffnen.', Font.systemFont(16), TINTE, 5);
     w.addSpacer();
   } else if (groesse === 'large' || groesse === 'extraLarge') {
     woche(w, plan);
   } else if (groesse === 'medium') {
+    const breite = Math.floor(KANTE - 14);
     const zeile = w.addStack();
     zeile.topAlignContent();
     for (const i of [0, 1]) {
-      if (i) zeile.addSpacer(14);
+      if (i) zeile.addSpacer();
       const spalte = zeile.addStack();
       spalte.layoutVertically();
-      spalte.size = new Size(136, 0);
-      tagesblock(spalte, plan, tagPlus(i));
+      spalte.size = new Size(breite, INNEN);
+      tagesblock(spalte, plan, tagPlus(i), breite);
     }
   } else {
-    tagesblock(w, plan, tagPlus(0));
+    tagesblock(w, plan, tagPlus(0), INNEN - 2);
   }
   return w;
 }
