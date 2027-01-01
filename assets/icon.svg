@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#4F6A5C"/>
+<g transform="translate(512 512) scale(.94) translate(-512 -530)">
+<!-- Einband mit Rücken -->
+<rect x="208" y="128" width="608" height="768" rx="44" fill="#C8323C"/>
+<!-- Seiten -->
+<path d="M336 790H796V860H336Z" fill="#CFDCD3"/>
+<path d="M336 825H796" stroke="#8FA79A" stroke-width="8"/>
+<!-- Lesebändchen -->
+<path d="M652 780h68v186l-34-34-34 34Z" fill="#F2C94C"/>
+<!-- Deckel -->
+<path d="M336 128H772a44 44 0 0 1 44 44V800H336Z" fill="#FFFEFA"/>
+<!-- Topf -->
+<g fill="#1E2B45">
+<path d="M420 462H732V590a66 66 0 0 1-66 66H486a66 66 0 0 1-66-66Z"/>
+<rect x="376" y="488" width="400" height="44" rx="22"/>
+<path d="M420 434a156 106 0 0 1 312 0Z"/>
+<circle cx="576" cy="312" r="30"/>
+</g>
+</g>
+</svg>
