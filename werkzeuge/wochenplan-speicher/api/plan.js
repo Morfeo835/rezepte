@@ -1,7 +1,7 @@
 // Gemeinsamer Speicher für den Wochenplan der Rezeptseite.
 // Eine JSON-Datei im privaten Blob-Store: { "2027-01-04": { mittag: {titel, rezept?}, abend: {...} } }
 import { timingSafeEqual } from 'node:crypto';
-import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
+import { get, head, put, BlobNotFoundError, BlobPreconditionFailedError } from '@vercel/blob';
 
 const DATEI = 'plan.json';
 const HERKUNFT = 'https://morfeo835.github.io';
@@ -21,10 +21,20 @@ function erlaubt(request) {
   return Boolean(process.env.PLAN_CODE) && ist.length === soll.length && timingSafeEqual(ist, soll);
 }
 
+// Den ETag liefert head(), nicht get(): Ab etwa 1 KB kommt die Datei komprimiert
+// an, ihr ETag ist dann schwach (W/"…") und ifMatch beim Schreiben schlägt immer fehl.
+// head() läuft zuerst: Ändert sich die Datei dazwischen, scheitert ifMatch und es wird neu gelesen.
 async function lesen() {
+  let etag;
+  try {
+    ({ etag } = await head(DATEI));
+  } catch (e) {
+    if (e instanceof BlobNotFoundError) return { plan: {}, etag: null };
+    throw e;
+  }
   const r = await get(DATEI, { access: 'private', useCache: false });
-  if (!r || r.statusCode !== 200) return { plan: {}, etag: null };
-  return { plan: JSON.parse(await new Response(r.stream).text()), etag: r.blob.etag };
+  if (!r || r.statusCode !== 200) throw new Error('Plan nicht lesbar');
+  return { plan: JSON.parse(await new Response(r.stream).text()), etag };
 }
 
 const istTag = (t) => {
